@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000">
+  <rect width="750" height="1000" fill="#fff"/>
+
+  <!-- 顶部色块 -->
+  <rect x="0" y="0" width="750" height="180" fill="#e65100"/>
+  <text x="60" y="100" font-family="PingFang SC, sans-serif" font-size="56" font-weight="900" fill="#fff">5 大核心能力</text>
+  <text x="60" y="145" font-family="PingFang SC, sans-serif" font-size="22" fill="rgba(255,255,255,0.85)">为什么值得花时间学</text>
+
+  <!-- 5 个能力卡片 -->
+  <g font-family="PingFang SC, sans-serif">
+    <!-- 1. Skill 系统 -->
+    <g transform="translate(60, 220)">
+      <rect width="630" height="120" rx="12" fill="#fff8e1" stroke="#ff9800" stroke-width="1.5"/>
+      <circle cx="50" cy="60" r="30" fill="#e65100"/>
+      <text x="50" y="69" font-size="26" font-weight="900" fill="#fff" text-anchor="middle">01</text>
+      <text x="105" y="50" font-size="26" font-weight="800" fill="#e65100">Skill 技能系统</text>
+      <text x="105" y="85" font-size="18" fill="#5d4037">7万+ 社区技能，一键安装，</text>
+      <text x="105" y="110" font-size="18" fill="#5d4037">用 /技能名 直接触发</text>
+    </g>
+
+    <!-- 2. 专家中心 -->
+    <g transform="translate(60, 360)">
+      <rect width="630" height="120" rx="12" fill="#fff8e1" stroke="#ff9800" stroke-width="1.5"/>
+      <circle cx="50" cy="60" r="30" fill="#ef6c00"/>
+      <text x="50" y="69" font-size="26" font-weight="900" fill="#fff" text-anchor="middle">02</text>
+      <text x="105" y="50" font-size="26" font-weight="800" fill="#ef6c00">专家中心</text>
+      <text x="105" y="85" font-size="18" fill="#5d4037">100+ 领域专家，按需召唤，</text>
+      <text x="105" y="110" font-size="18" fill="#5d4037">还能组专家团协作</text>
+    </g>
+
+    <!-- 3. 记忆系统 -->
+    <g transform="translate(60, 500)">
+      <rect width="630" height="120" rx="12" fill="#fff8e1" stroke="#ff9800" stroke-width="1.5"/>
+      <circle cx="50" cy="60" r="30" fill="#f57c00"/>
+      <text x="50" y="69" font-size="26" font-weight="900" fill="#fff" text-anchor="middle">03</text>
+      <text x="105" y="50" font-size="26" font-weight="800" fill="#f57c00">三层记忆系统</text>
+      <text x="105" y="85" font-size="18" fill="#5d4037">云记忆 + 用户级 + 工作区，</text>
+      <text x="105" y="110" font-size="18" fill="#5d4037">越用越懂你</text>
+    </g>
+
+    <!-- 4. 自动化 -->
+    <g transform="translate(60, 640)">
+      <rect width="630" height="120" rx="12" fill="#fff8e1" stroke="#ff9800" stroke-width="1.5"/>
+      <circle cx="50" cy="60" r="30" fill="#fb8c00"/>
+      <text x="50" y="69" font-size="26" font-weight="900" fill="#fff" text-anchor="middle">04</text>
+      <text x="105" y="50" font-size="26" font-weight="800" fill="#fb8c00">定时自动化</text>
+      <text x="105" y="85" font-size="18" fill="#5d4037">RRULE 调度，24h 无人值守，</text>
+      <text x="105" y="110" font-size="18" fill="#5d4037">日报/周报/监控自动跑</text>
+    </g>
+
+    <!-- 5. MCP 连接器 -->
+    <g transform="translate(60, 780)">
+      <rect width="630" height="120" rx="12" fill="#fff8e1" stroke="#ff9800" stroke-width="1.5"/>
+      <circle cx="50" cy="60" r="30" fill="#ff9800"/>
+      <text x="50" y="69" font-size="26" font-weight="900" fill="#fff" text-anchor="middle">05</text>
+      <text x="105" y="50" font-size="26" font-weight="800" fill="#ff9800">MCP 连接器</text>
+      <text x="105" y="85" font-size="18" fill="#5d4037">腾讯文档/QQ邮箱/飞书/企微</text>
+      <text x="105" y="110" font-size="18" fill="#5d4037">一键打通外部服务</text>
+    </g>
+  </g>
+
+  <text x="375" y="955" font-family="PingFang SC, sans-serif" font-size="18" fill="#999" text-anchor="middle">详细教程见橙皮书第三篇</text>
+</svg>

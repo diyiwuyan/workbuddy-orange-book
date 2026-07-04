@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000">
+  <rect width="750" height="1000" fill="#fff8e1"/>
+
+  <!-- 顶部色块 -->
+  <rect x="0" y="0" width="750" height="180" fill="#e65100"/>
+  <text x="60" y="100" font-family="PingFang SC, sans-serif" font-size="56" font-weight="900" fill="#fff">这份橙皮书适合谁？</text>
+  <text x="60" y="145" font-family="PingFang SC, sans-serif" font-size="22" fill="rgba(255,255,255,0.85)">4 类人群，对号入座</text>
+
+  <!-- 4 类人群 -->
+  <g font-family="PingFang SC, sans-serif">
+    <!-- 1. 零基础 -->
+    <g transform="translate(60, 230)">
+      <rect width="300" height="200" rx="16" fill="#fff" stroke="#ff9800" stroke-width="2"/>
+      <circle cx="50" cy="50" r="28" fill="#e65100"/>
+      <text x="50" y="58" font-size="28" font-weight="900" fill="#fff" text-anchor="middle">🌱</text>
+      <text x="95" y="58" font-size="22" font-weight="800" fill="#e65100">零基础小白</text>
+      <text x="25" y="110" font-size="17" fill="#5d4037">第一次用 WorkBuddy</text>
+      <text x="25" y="140" font-size="17" fill="#5d4037">想系统上手</text>
+      <text x="25" y="175" font-size="15" fill="#999">→ 走「快速上手路线」</text>
+    </g>
+
+    <!-- 2. 办公人群 -->
+    <g transform="translate(390, 230)">
+      <rect width="300" height="200" rx="16" fill="#fff" stroke="#ff9800" stroke-width="2"/>
+      <circle cx="50" cy="50" r="28" fill="#ef6c00"/>
+      <text x="50" y="58" font-size="28" font-weight="900" fill="#fff" text-anchor="middle">💼</text>
+      <text x="95" y="58" font-size="22" font-weight="800" fill="#ef6c00">办公人群</text>
+      <text x="25" y="110" font-size="17" fill="#5d4037">运营 / 数据 / 行政</text>
+      <text x="25" y="140" font-size="17" fill="#5d4037">想接入真实工作流</text>
+      <text x="25" y="175" font-size="15" fill="#999">→ 走「办公核心路线」</text>
+    </g>
+
+    <!-- 3. 开发者 -->
+    <g transform="translate(60, 460)">
+      <rect width="300" height="200" rx="16" fill="#fff" stroke="#ff9800" stroke-width="2"/>
+      <circle cx="50" cy="50" r="28" fill="#f57c00"/>
+      <text x="50" y="58" font-size="28" font-weight="900" fill="#fff" text-anchor="middle">💻</text>
+      <text x="95" y="58" font-size="22" font-weight="800" fill="#f57c00">开发者</text>
+      <text x="25" y="110" font-size="17" fill="#5d4037">程序员 / 技术负责人</text>
+      <text x="25" y="140" font-size="17" fill="#5d4037">想比较 AI 工具差异</text>
+      <text x="25" y="175" font-size="15" fill="#999">→ 走「开发者路线」</text>
+    </g>
+
+    <!-- 4. 自动化爱好者 -->
+    <g transform="translate(390, 460)">
+      <rect width="300" height="200" rx="16" fill="#fff" stroke="#ff9800" stroke-width="2"/>
+      <circle cx="50" cy="50" r="28" fill="#fb8c00"/>
+      <text x="50" y="58" font-size="28" font-weight="900" fill="#fff" text-anchor="middle">⚡</text>
+      <text x="95" y="58" font-size="22" font-weight="800" fill="#fb8c00">自动化爱好者</text>
+      <text x="25" y="110" font-size="17" fill="#5d4037">想搭建 AI 定时任务</text>
+      <text x="25" y="140" font-size="17" fill="#5d4037">让 AI 24h 帮你干活</text>
+      <text x="25" y="175" font-size="15" fill="#999">→ 走「自动化专题路线」</text>
+    </g>
+  </g>
+
+  <!-- 阅读路线表 -->
+  <text x="60" y="730" font-family="PingFang SC, sans-serif" font-size="24" font-weight="700" fill="#bf360c">4 条阅读路线</text>
+
+  <g font-family="PingFang SC, sans-serif" font-size="17" fill="#5d4037">
+    <text x="60" y="775">① 快速上手 → 0→1→2→4 篇</text>
+    <text x="60" y="810">② 办公核心 → 1→2→3→4 篇</text>
+    <text x="60" y="845">③ 开发者路线 → 1→2→3→案例4</text>
+    <text x="60" y="880">④ 自动化专题 → 2→3.4→案例5</text>
+  </g>
+
+  <text x="375" y="945" font-family="PingFang SC, sans-serif" font-size="18" fill="#999" text-anchor="middle">不用从头读到尾，按需选路线</text>
+</svg>

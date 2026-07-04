@@ -1,0 +1,1515 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WorkBuddy 橙皮书</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #2c2c2c;
+    background: #fff;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 50px;
+  }
+
+  /* ===== Cover Page ===== */
+  .cover {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+    border-radius: 12px;
+    margin-bottom: 40px;
+    page-break-after: always;
+  }
+  .cover-sub {
+    font-size: 13px;
+    color: #e65100;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+  }
+  .cover-title {
+    font-size: 72px;
+    font-weight: 900;
+    color: #e65100;
+    letter-spacing: -2px;
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+  .cover-sub2 {
+    font-size: 18px;
+    color: #bf360c;
+    margin-bottom: 30px;
+  }
+  .cover-line {
+    width: 80px;
+    height: 4px;
+    background: #e65100;
+    margin: 0 auto 30px;
+    border-radius: 2px;
+  }
+  .cover-book {
+    font-size: 42px;
+    font-weight: 900;
+    color: #e65100;
+    letter-spacing: 12px;
+    margin-bottom: 10px;
+  }
+  .cover-desc {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 6px;
+  }
+  .cover-desc2 {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 40px;
+  }
+  .cover-author {
+    font-size: 16px;
+    color: #e65100;
+    letter-spacing: 4px;
+    margin-bottom: 50px;
+  }
+  .cover-sections {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+  }
+  .cover-section {
+    font-size: 13px;
+    color: #555;
+    text-align: center;
+  }
+  .cover-section .cs-num {
+    display: block;
+    font-size: 22px;
+    font-weight: 900;
+    color: #e65100;
+    margin-bottom: 4px;
+  }
+  .cover-footer {
+    font-size: 14px;
+    color: #999;
+    letter-spacing: 2px;
+  }
+
+  /* ===== Typography ===== */
+  h1 {
+    font-size: 28px;
+    font-weight: 900;
+    color: #e65100;
+    border-bottom: 3px solid #ff9800;
+    padding-bottom: 10px;
+    margin: 48px 0 20px;
+    page-break-after: avoid;
+  }
+  h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #f57c00;
+    border-left: 5px solid #ff9800;
+    padding-left: 14px;
+    margin: 36px 0 14px;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ef6c00;
+    margin: 28px 0 10px;
+    page-break-after: avoid;
+  }
+  h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #e65100;
+    margin: 20px 0 8px;
+  }
+
+  p { margin: 10px 0; }
+
+  strong { color: #e65100; font-weight: 700; }
+
+  blockquote {
+    border-left: 4px solid #ff9800;
+    background: #fff8e1;
+    margin: 16px 0;
+    padding: 12px 18px;
+    border-radius: 0 8px 8px 0;
+    color: #5d4037;
+    font-style: italic;
+  }
+
+  code {
+    background: #f5f5f5;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 13px;
+    font-family: 'Fira Code', 'Consolas', monospace;
+    color: #d84315;
+  }
+
+  pre {
+    background: #263238;
+    color: #eceff1;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0;
+    overflow-x: auto;
+    font-size: 13px;
+    line-height: 1.6;
+    page-break-inside: avoid;
+  }
+  pre code {
+    background: none;
+    border: none;
+    padding: 0;
+    color: inherit;
+    font-size: inherit;
+  }
+
+  /* ===== Tables ===== */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  th {
+    background: linear-gradient(135deg, #ff9800, #f57c00);
+    color: white;
+    padding: 10px 14px;
+    text-align: left;
+    font-weight: 700;
+  }
+  td {
+    padding: 9px 14px;
+    border-bottom: 1px solid #eee;
+  }
+  tr:nth-child(even) td {
+    background: #fff8e1;
+  }
+
+  /* ===== Lists ===== */
+  ul, ol {
+    margin: 10px 0 10px 24px;
+  }
+  li { margin: 5px 0; }
+
+  /* ===== Horizontal Rule ===== */
+  hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, #ff9800, transparent);
+    margin: 36px 0;
+  }
+
+  /* ===== Page Break ===== */
+  .page-break {
+    page-break-after: always;
+  }
+
+  /* ===== Inline Images (in tables, blockquotes, etc.) ===== */
+  img.inline-img {
+    max-width: 100%;
+    max-height: 180px;
+    border-radius: 6px;
+    vertical-align: middle;
+  }
+
+  /* ===== Print Styles ===== */
+  @media print {
+    @page { size: A4; margin: 12mm; }
+    body { padding: 0; }
+    .cover { page-break-after: always; padding: 40px 20px; }
+    .contact-page { page-break-after: always; padding: 30px 20px; }
+    pre, table, blockquote { page-break-inside: avoid; }
+    h1, h2, h3 { page-break-after: avoid; }
+    figure.img-figure img { max-width: 100%; }
+  }
+
+  /* ===== TOC (if present) ===== */
+  .toc { margin: 20px 0 40px; }
+  .toc h2 { border-left: none; padding-left: 0; }
+
+  /* ===== Contact Page ===== */
+  .contact-page {
+    text-align: center;
+    padding: 50px 30px 40px;
+    background: linear-gradient(135deg, #fff8e1 0%, #fff3e0 100%);
+    border-radius: 12px;
+    margin: 20px 0 40px;
+    page-break-after: always;
+  }
+  .contact-page h2 {
+    font-size: 26px;
+    border-left: none;
+    padding-left: 0;
+    color: #e65100;
+    margin-bottom: 16px;
+    text-align: center;
+  }
+  .contact-page h3 {
+    font-size: 18px;
+    color: #f57c00;
+    margin-top: 28px;
+    margin-bottom: 10px;
+    text-align: left;
+  }
+  .contact-page p,
+  .contact-page blockquote {
+    text-align: left;
+  }
+  .contact-page blockquote {
+    margin: 12px auto;
+    max-width: 500px;
+  }
+  .contact-page table {
+    width: 100%;
+    max-width: 680px;
+    margin: 16px auto;
+  }
+  .contact-page td {
+    text-align: center;
+    vertical-align: top;
+    padding: 8px;
+    border-bottom: none !important;
+    background: transparent !important;
+  }
+  .contact-page img {
+    max-width: 160px;
+    max-height: 160px;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(230,81,0,0.12);
+  }
+  .contact-page figcaption {
+    display: none;
+  }
+
+  /* ===== Image Figures ===== */
+  figure.img-figure {
+    margin: 20px 0;
+    text-align: center;
+    page-break-inside: avoid;
+  }
+  figure.img-figure img {
+    max-width: 100%;
+    max-height: 500px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border: 1px solid #eee;
+  }
+  figure.img-figure figcaption {
+    font-size: 13px;
+    color: #888;
+    margin-top: 8px;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+
+    <div class="cover">
+      <div class="cover-sub">WORKBUDDY · ORANGE BOOK &nbsp;&nbsp;|&nbsp;&nbsp; NON-OFFICIAL GUIDE / 非官方指南</div>
+      <div class="cover-title">WorkBuddy</div>
+      <div class="cover-sub2">写给创作者、开发者与 AI 工具重度用户的使用手册</div>
+      <div class="cover-line"></div>
+      <div class="cover-book">橙皮书</div>
+      <div class="cover-desc">从安装到实战案例的全链路使用指南</div>
+      <div class="cover-desc2">非官方开源指南 · 持续更新版</div>
+      <div class="cover-author">编 著 / BY 武小森</div>
+      <div class="cover-sections">
+        <div class="cover-section"><span class="cs-num">01</span>认识 WorkBuddy</div>
+        <div class="cover-section"><span class="cs-num">02</span>安装与配置</div>
+        <div class="cover-section"><span class="cs-num">03</span>核心功能</div>
+        <div class="cover-section"><span class="cs-num">04</span>标准工作流</div>
+        <div class="cover-section"><span class="cs-num">05</span>实战案例库</div>
+      </div>
+      <div class="cover-footer">v0.2.0 &nbsp;·&nbsp; 2026 · 07</div>
+    </div>
+    <div class="page-break"></div>
+    
+<h1 id="WORKBUDDYORANGEBOOK">WORKBUDDY · ORANGE BOOK</h1>
+<h2 id="NON-OFFICIALGUIDE非官方指南">NON-OFFICIAL GUIDE / 非官方指南</h2>
+<hr>
+<p>&lt;span style=&quot;font-size: 48px; font-weight: bold;&quot;&gt;WorkBuddy&lt;/span&gt;</p>
+<h3 id="全场景AIAgent桌面工作台使用手册">全场景 AI Agent 桌面工作台使用手册</h3>
+<hr>
+<h2 id="橙皮书">橙皮书</h2>
+<h3 id="从安装到自动化全链路系统指南">从安装到自动化全链路系统指南</h3>
+<p><strong>非官方开源指南 · 持续更新版</strong></p>
+<p><strong>编 著 / BY 武小森</strong></p>
+<hr>
+<div class="table-wrap"><table>
+<tr><th>01</th><th>02</th><th>03</th><th>04</th><th>05</th></tr>
+<tr><td>认识 WorkBuddy</td><td>安装与配置</td><td>核心功能</td><td>标准工作流</td><td>实战案例库</td></tr>
+</table></div>
+<p>适合零基础上手、想把 WorkBuddy 接入真实工作流，以及希望系统化掌握 AI Agent 桌面工作台的创作者、运营者和开发者。</p>
+<p><strong>v0.2.0 · 2026 · 07</strong></p>
+<hr>
+<div class="contact-page"><h2>联系方式</h2><p>本橙皮书由 <strong>武小森</strong> 编写。如需交流 AI 使用心得、获取更新通知或加入读者社群，可通过以下方式联系：</p><h3>知识星球</h3><p>陆续更新各种 AI 使用图文和视频教程、AI 动向、使用技巧，并答疑解惑。</p><img src="contact-xingqiu-large.jpg" alt="知识星球二维码" /><blockquote>知识星球限 100 人，满员后不再接受新成员。</blockquote><h3>其他联系方式</h3><table>  <tr><th>公众号</th><th>视频号</th><th>个人微信</th></tr>  <tr>    <td><img src="contact-official.jpg" alt="公众号" /></td>    <td><img src="contact-video.jpg" alt="视频号" /></td>    <td><img src="contact-wechat.jpg" alt="个人微信" /></td>  </tr>  <tr>    <td>获取最新 AI 工具指南和实战案例</td>    <td>观看 AI 工具视频教程</td>    <td>直接添加作者微信（备注：橙皮书读者）</td>  </tr></table></div>
+<hr>
+<h1 id="WorkBuddy橙皮书从安装到自动化全链路系统指南">WorkBuddy 橙皮书：从安装到自动化全链路系统指南</h1>
+<h2 id="非官方开源指南持续更新版">非官方开源指南 · 持续更新版</h2>
+<h3 id="写给创作者开发者和AI工具重度用户的全功能使用手册">写给创作者、开发者和 AI 工具重度用户的全功能使用手册</h3>
+<div class="table-wrap"><table>
+<tr><th>版本</th><th>最后校验</th><th>资料性质</th></tr>
+<tr><td>v0.2.0</td><td>2026-07-04</td><td>非官方指南，不代表 WorkBuddy 官方文档或产品承诺</td></tr>
+</table></div>
+<blockquote>本文以 2026 年 6 月可访问的 WorkBuddy 桌面端、Skill 系统、MCP 连接器、自动化功能、专家中心为参考。WorkBuddy 更新很快，功能入口、配置路径、界面布局都可能变化；涉及具体功能时，请以 WorkBuddy 官方文档和当前版本为准。</blockquote>
+<hr>
+<h2 id="目录">目录</h2>
+<p><strong>0. 使用说明</strong></p>
+<ul><li>0.1 重要声明</li></ul>
+<ul><li>0.2 这份橙皮书适合谁</li></ul>
+<ul><li>0.3 阅读路线</li></ul>
+<p><strong>第一篇：先搞懂 WorkBuddy 是什么</strong></p>
+<ul><li>WorkBuddy 产品定位</li></ul>
+<ul><li>核心能力一览</li></ul>
+<ul><li>Ask / Plan / Craft 三大模式</li></ul>
+<ul><li>WorkBuddy 与同类工具的区别</li></ul>
+<ul><li>什么时候适合用 WorkBuddy</li></ul>
+<ul><li>什么时候不适合</li></ul>
+<p><strong>第二篇：安装、配置与界面认识</strong></p>
+<ul><li>安装前准备</li></ul>
+<ul><li>客户端安装（Windows / macOS）</li></ul>
+<ul><li>首次启动与登录</li></ul>
+<ul><li>界面布局全解析</li></ul>
+<ul><li>权限模式配置</li></ul>
+<ul><li>模型选择</li></ul>
+<ul><li>工作空间设置</li></ul>
+<p><strong>第三篇：核心功能详解</strong></p>
+<ul><li>3.1 Skill 系统（技能）</li></ul>
+<ul><li>3.2 专家中心（Expert）</li></ul>
+<ul><li>3.3 记忆系统（Memory）</li></ul>
+<ul><li>3.4 自动化（Automation）</li></ul>
+<ul><li>3.5 连接器（Connector / MCP）</li></ul>
+<ul><li>3.6 助理（远程操控）</li></ul>
+<ul><li>3.7 项目与多工作区管理</li></ul>
+<ul><li>3.8 结果面板与文件管理</li></ul>
+<p><strong>第四篇：标准工作流</strong></p>
+<ul><li>从需求到交付的完整链路</li></ul>
+<ul><li>WorkBuddy 任务模板库</li></ul>
+<p><strong>第五篇：实战案例库</strong></p>
+<ul><li>实战案例一：每日办公自动化流水线</li></ul>
+<ul><li>实战案例二：数据分析与报告生成</li></ul>
+<ul><li>实战案例三：内容创作全流程</li></ul>
+<ul><li>实战案例四：代码审查自动化</li></ul>
+<ul><li>实战案例五：竞品监控与资讯推送</li></ul>
+<p><strong>附录</strong></p>
+<ul><li>附录 A：Skill 开发指南</li></ul>
+<ul><li>附录 B：MCP 配置参考</li></ul>
+<ul><li>附录 C：模型选择对照表</li></ul>
+<ul><li>附录 D：指令速查表</li></ul>
+<ul><li>附录 E：常见问题与避坑指南</li></ul>
+<hr>
+<h1 id="0使用说明">0. 使用说明</h1>
+<h2 id="01重要声明">0.1 重要声明</h2>
+<ul><li>本资料为<strong>非官方指南</strong>，不代表 WorkBuddy 官方文档。</li></ul>
+<ul><li>所有功能以 WorkBuddy 官方文档和实际版本为准。</li></ul>
+<ul><li>本橙皮书会随着 WorkBuddy 更新持续维护。</li></ul>
+<ul><li>建议读者优先查看官方文档最新版：https://www.workbuddy.ai/docs/workbuddy/</li></ul>
+<h2 id="02这份橙皮书适合谁">0.2 这份橙皮书适合谁</h2>
+<div class="table-wrap"><table>
+<tr><th>人群</th><th>适合原因</th></tr>
+<tr><td>完全没用过 WorkBuddy，想系统上手的人</td><td>第一篇到第三篇覆盖完整入门路径</td></tr>
+<tr><td>会用 AI 工具，想把 WorkBuddy 接入真实工作流的人</td><td>第三篇核心功能 + 第四篇标准工作流</td></tr>
+<tr><td>已经用过 ChatGPT / Cursor，想比较 WorkBuddy 工作流的人</td><td>第一篇有详细对比</td></tr>
+<tr><td>办公人群（运营 / 数据分析 / 行政管理）</td><td>实战案例一、二、五直接可复用</td></tr>
+<tr><td>开发者 / 技术负责人</td><td>实战案例四（代码审查自动化）</td></tr>
+<tr><td>想搭建 AI 自动化流程的人</td><td>第三篇 3.4 自动化 + 实战案例五</td></tr>
+</table></div>
+<h2 id="03阅读路线">0.3 阅读路线</h2>
+<div class="table-wrap"><table>
+<tr><th>路线</th><th>适合人群</th><th>阅读顺序</th></tr>
+<tr><td><strong>快速上手路线</strong></td><td>第一次用 WorkBuddy</td><td>0. 使用说明 → 第一篇 → 第二篇 → 第四篇 → 选读实战案例</td></tr>
+<tr><td><strong>办公核心路线</strong></td><td>运营 / 数据分析 / 行政</td><td>第一篇 → 第二篇 → 第三篇（Skill / 专家 / 自动化）→ 第四篇</td></tr>
+<tr><td><strong>开发者路线</strong></td><td>程序员 / 技术负责人</td><td>第一篇 → 第二篇 → 第三篇（MCP / 自动化 / Craft 模式）→ 实战案例四</td></tr>
+<tr><td><strong>自动化专题路线</strong></td><td>想搭建自动化的所有人</td><td>第二篇（权限模式）→ 第三篇 3.4 自动化 → 实战案例五</td></tr>
+</table></div>
+<hr>
+<h1 id="第一篇先搞懂WorkBuddy是什么">第一篇：先搞懂 WorkBuddy 是什么</h1>
+<h2 id="WorkBuddy产品定位">WorkBuddy 产品定位</h2>
+<h3 id="它到底是什么">它到底是什么</h3>
+<p>WorkBuddy 是腾讯推出的<strong>全场景 AI Agent 桌面工作台</strong>。</p>
+<p>很多人第一次听到 WorkBuddy，会下意识把它理解成&quot;又一个 AI 聊天工具&quot;。</p>
+<p>但如果只把 WorkBuddy 当成&quot;一个能对话的 AI&quot;，你很容易低估它。</p>
+<p>WorkBuddy 真正重要的地方，不是它能回答问题，而是它代表了 AI 助手的一次角色变化：</p>
+<blockquote><strong>以前，AI 是对话框里回答你问题的人。</strong></blockquote>
+<blockquote><strong>后来，AI 是在编辑器里和你一起改代码的人。</strong></blockquote>
+<blockquote><strong>现在，WorkBuddy 是一个可以被交代任务的工程执行者——而且它能操作你电脑上的真实文件。</strong></blockquote>
+<p>它不只是回答你&quot;这篇文章怎么写&quot;，而是可以：</p>
+<ul><li>读取你本地的文件和项目</li></ul>
+<ul><li>理解上下文和需求</li></ul>
+<ul><li>制定执行计划</li></ul>
+<ul><li>调用 Skill 完成专项任务</li></ul>
+<ul><li>连接外部工具（MCP）扩展能力</li></ul>
+<ul><li>记住你的偏好和历史</li></ul>
+<ul><li>把结果直接交付到你需要的地方</li></ul>
+<p>这就是 WorkBuddy 和普通 AI 聊天工具最大的区别。</p>
+<hr>
+<h3 id="核心能力一览">核心能力一览</h3>
+<div class="table-wrap"><table>
+<tr><th>能力</th><th>说明</th></tr>
+<tr><td><strong>一句话任务指派</strong></td><td>用自然语言描述需求，无需复杂操作</td></tr>
+<tr><td><strong>自主规划与执行</strong></td><td>自动拆解任务、规划步骤、交付结果</td></tr>
+<tr><td><strong>并行多任务</strong></td><td>同时启动和管理多个任务，通过侧边栏切换</td></tr>
+<tr><td><strong>本地文件操作</strong></td><td>读取授权文件夹，批量处理文件</td></tr>
+<tr><td><strong>可验证的结果</strong></td><td>生成的文档、表格、PPT 可直接使用</td></tr>
+<tr><td><strong>Skill 扩展</strong></td><td>兼容 OpenClaw 技能生态，7万+ 社区技能</td></tr>
+<tr><td><strong>专家系统</strong></td><td>100+ 领域专家，按需召唤</td></tr>
+<tr><td><strong>自动化</strong></td><td>定时触发，724 小时无人值守执行</td></tr>
+<tr><td><strong>连接器</strong></td><td>打通腾讯文档、QQ 邮箱、飞书等外部服务</td></tr>
+</table></div>
+<hr>
+<h3 id="三大工作模式">三大工作模式</h3>
+<p>WorkBuddy 的核心交互分为三个模式，覆盖不同信任程度和任务复杂度：</p>
+<div class="table-wrap"><table>
+<tr><th>模式</th><th>权限</th><th>行为</th><th>打个比方</th></tr>
+<tr><td><strong>Ask</strong></td><td>仅对话</td><td>只回答问题，完全不碰文件</td><td>只提建议的顾问</td></tr>
+<tr><td><strong>Plan</strong></td><td>先读后写</td><td>先出执行计划，逐条确认后才执行</td><td>写好计划书再动手的助手</td></tr>
+<tr><td><strong>Craft</strong></td><td>可读写 + 执行</td><td>直接操作文件、运行代码，每步仍需你确认</td><td>坐你旁边干活的搭档</td></tr>
+</table></div>
+<p><strong>使用建议</strong>：</p>
+<ul><li>日常 90% 的任务用 <strong>Plan</strong>（先计划后执行，可控）</li></ul>
+<ul><li>咨询讨论用 <strong>Ask</strong>（不需要操作文件）</li></ul>
+<ul><li>批量文件处理和写代码用 <strong>Craft</strong>（效率高，但需盯紧）</li></ul>
+<blockquote>💡 <strong>进阶技巧</strong>：可以在记忆（Memory）中写入&quot;任何项目开始时先思考，然后制定计划，最后才执行&quot;的规则，让 Plan 模式成为默认行为。</blockquote>
+<hr>
+<h2 id="WorkBuddy与同类工具的区别">WorkBuddy 与同类工具的区别</h2>
+<h3 id="vsChatGPT">vs ChatGPT</h3>
+<div class="table-wrap"><table>
+<tr><th>对比维度</th><th>ChatGPT</th><th>WorkBuddy</th></tr>
+<tr><td>主要定位</td><td>对话式 AI 助手</td><td>AI Agent 桌面工作台</td></tr>
+<tr><td>文件操作</td><td>需手动上传/下载</td><td>直接读写本地授权文件</td></tr>
+<tr><td>外部工具</td><td>插件/GPTs</td><td>MCP 连接器（更开放）</td></tr>
+<tr><td>自动化</td><td>需手动触发</td><td>支持定时自动化</td></tr>
+<tr><td>专属专家</td><td>不支持</td><td>100+ 领域专家，按需召唤</td></tr>
+</table></div>
+<p><strong>更合理的用法</strong>：用 ChatGPT 做头脑风暴、想法验证；用 WorkBuddy 执行完整的工作流和任务交付。</p>
+<hr>
+<h3 id="vsCursorClaudeCode">vs Cursor / Claude Code</h3>
+<div class="table-wrap"><table>
+<tr><th>对比维度</th><th>Cursor / Claude Code</th><th>WorkBuddy</th></tr>
+<tr><td>主要定位</td><td>AI 编辑器 / 终端 Agent</td><td>全场景桌面 Agent</td></tr>
+<tr><td>适用场景</td><td>代码开发</td><td>办公 + 开发 + 内容创作</td></tr>
+<tr><td>文件操作</td><td>编辑器内</td><td>本地文件系统 + 终端</td></tr>
+<tr><td>内容创作</td><td>不支持</td><td>支持（文档、PPT、PDF）</td></tr>
+<tr><td>专家系统</td><td>不支持</td><td>支持（可召唤领域专家）</td></tr>
+<tr><td>自动化</td><td>不支持</td><td>支持（定时任务）</td></tr>
+</table></div>
+<p><strong>合理的用法是组合使用</strong>：用 Cursor 做日常编码；用 WorkBuddy 做跨工具全流程任务和自动化。</p>
+<hr>
+<h3 id="vsQQ小龙虾">vs QQ 小龙虾</h3>
+<p>很多人会混淆 WorkBuddy 和 QQ 小龙虾，它们是不同的产品：</p>
+<div class="table-wrap"><table>
+<tr><th>对比项</th><th>WorkBuddy</th><th>QQ 小龙虾</th></tr>
+<tr><td>定位</td><td>办公场景为主</td><td>生活场景为主</td></tr>
+<tr><td>安装方式</td><td>下载独立客户端</td><td>集成在 QQ 中</td></tr>
+<tr><td>功能复杂度</td><td>支持多步骤复杂任务</td><td>偏向轻量任务</td></tr>
+<tr><td>远程控制</td><td>支持多种 IM 工具</td><td>主要依赖 QQ</td></tr>
+<tr><td>适用人群</td><td>办公、技术、运营人员</td><td>普通用户</td></tr>
+</table></div>
+<hr>
+<h2 id="什么时候适合用WorkBuddy">什么时候适合用 WorkBuddy</h2>
+<p>适合 WorkBuddy 的任务，一般有几个特点：</p>
+<ul><li>目标明确</li></ul>
+<ul><li>上下文可读取（本地文件/历史记忆）</li></ul>
+<ul><li>结果能验证</li></ul>
+<ul><li>有重复性，值得自动化</li></ul>
+<ul><li>需要调用多个工具串联完成</li></ul>
+<p><strong>典型场景</strong>：</p>
+<ul><li>办公文档生成（周报、PRD、分析报告）</li></ul>
+<ul><li>数据处理（Excel 合并、可视化、汇总）</li></ul>
+<ul><li>内容创作（公众号文章、小红书文案、PPT）</li></ul>
+<ul><li>文件批量处理（格式转换、重命名、归档）</li></ul>
+<ul><li>代码辅助（生成、审查、文档）</li></ul>
+<ul><li>定时自动化（日报、资讯推送、数据备份）</li></ul>
+<hr>
+<h2 id="什么时候不适合直接用WorkBuddy">什么时候不适合直接用 WorkBuddy</h2>
+<p>不建议直接让 WorkBuddy 处理：</p>
+<ul><li>涉及高度敏感且未授权给 AI 的机密数据</li></ul>
+<ul><li>需要人类判断的创意决策（它可以建议，但最终决定权在你）</li></ul>
+<ul><li>没有备份的重要文件的大规模批量操作</li></ul>
+<ul><li>你自己也无法验收的复杂任务</li></ul>
+<blockquote><strong>核心原则</strong>：WorkBuddy 可以提高效率，但不能替你做判断。如果你判断不了结果对不对，就不要让它独立完成。</blockquote>
+<hr>
+<h1 id="第二篇安装配置与界面认识">第二篇：安装、配置与界面认识</h1>
+<h2 id="安装前准备">安装前准备</h2>
+<h3 id="系统要求">系统要求</h3>
+<div class="table-wrap"><table>
+<tr><th>系统</th><th>最低版本</th><th>其他要求</th></tr>
+<tr><td>macOS</td><td>12.0+</td><td>Apple 芯片或 Intel，约 200MB 磁盘空间</td></tr>
+<tr><td>Windows</td><td>10+</td><td>.NET 运行时（精简版 Windows 需手动安装），约 200MB</td></tr>
+<tr><td>Linux</td><td>主流发行版</td><td>见官方文档</td></tr>
+</table></div>
+<h3 id="账号准备">账号准备</h3>
+<ul><li>WorkBuddy 账号（微信 / 企业微信 / QQ 登录）</li></ul>
+<ul><li>新用户首次登录赠送 <strong>5000 Credits</strong> 免费额度</li></ul>
+<ul><li>每日签到可额外领取积分</li></ul>
+<blockquote>⚠️ <strong>重要</strong>：建议登录后第一时间修改<strong>默认工作空间存储路径</strong>。默认路径在 C 盘，长期使用会导致 C 盘空间不足。修改路径：点击头像 → 设置 → 系统设置 → 修改工作空间路径。</blockquote>
+<hr>
+<h2 id="客户端安装">客户端安装</h2>
+<h3 id="Windows安装步骤">Windows 安装步骤</h3>
+<p>1. 访问官网 https://www.workbuddy.cn/work/ 下载 Windows 安装包（约 150-180MB） 2. 找到下载的 <code>WorkBuddySetup.exe</code>，<strong>右键 → 以管理员身份运行</strong>（这是插件正常安装的关键） 3. 建议使用默认安装路径（<code>C:\Program Files\Tencent\WorkBuddy</code>），避免中文路径引发兼容性问题 4. 安装完成后桌面自动生成快捷方式</p>
+<h3 id="macOS安装步骤">macOS 安装步骤</h3>
+<p>1. 访问官网下载 macOS 安装包（<code>.dmg</code> 文件） 2. 双击 <code>.dmg</code> 文件，将 WorkBuddy 图标拖入&quot;应用程序&quot;文件夹 3. 若提示&quot;无法打开，因为 Apple 无法检查其是否包含恶意软件&quot;：</p>
+<ul><li>前往「系统设置 → 隐私与安全」</li></ul>
+<ul><li>在&quot;安全性&quot;栏点击「仍要打开」</li></ul>
+<p>4. 完成系统授权后重新打开即可</p>
+<hr>
+<h2 id="首次启动与登录">首次启动与登录</h2>
+<p>1. 双击打开客户端，进入登录界面 2. 使用微信 / 企业微信 / QQ <strong>扫码登录</strong>（无需手动输入账号密码） 3. 首次登录后，系统自动发放新手权益（5000 Credits + 10 款常用技能包，有效期 30 天）</p>
+<hr>
+<h2 id="界面布局全解析">界面布局全解析</h2>
+<p>WorkBuddy 采用经典的三栏布局，和大多数桌面 AI 工作台一致，学会一个，其他基本都会。</p>
+<pre><code>┌────────────┬──────────────────────────────┬─────────────┐
+│            │                            │             │
+│  左侧导航栏  │       主对话区                │   结果面板    │
+│            │                            │             │
+│  · 新建任务 │   任务标题栏              │  · Artifacts │
+│  · 技能    │   消息列表               │  · 所有文件  │
+│  · 专家    │   输入区                │  · 变更预览  │
+│  · 连接器   │                            │  · 文件预览  │
+│  · 自动化   │                            │             │
+│  · 资料库   │                            │             │
+│  · 头像设置 │                            │             │
+└────────────┴──────────────────────────────┴─────────────┘</code></pre>
+<p><strong>📸 WorkBuddy 主界面</strong>（三栏布局：左侧导航 + 中间对话区 + 右侧结果面板）</p>
+<figure class="img-figure"><img src="imgs/screenshot-main.png" alt="WorkBuddy 主界面"><figcaption>WorkBuddy 主界面</figcaption></figure>
+<h3 id="左侧导航栏">左侧导航栏</h3>
+<div class="table-wrap"><table>
+<tr><th>入口</th><th>功能</th></tr>
+<tr><td><strong>新建任务</strong></td><td>创建新对话 / 新任务</td></tr>
+<tr><td><strong>技能</strong></td><td>进入 SkillHub，管理已安装和推荐的技能</td></tr>
+<tr><td><strong>专家</strong></td><td>进入专家中心，召唤领域专家或专家团</td></tr>
+<tr><td><strong>连接器</strong></td><td>管理 MCP 连接器（腾讯文档、QQ 邮箱等）</td></tr>
+<tr><td><strong>自动化</strong></td><td>管理定时自动化任务</td></tr>
+<tr><td><strong>资料库</strong></td><td>管理知识库和外部文档来源</td></tr>
+<tr><td><strong>头像</strong></td><td>进入个人设置（模型选择、权限管理、Claw 设置）</td></tr>
+</table></div>
+<p><strong>📸 左侧导航栏与资料库菜单</strong></p>
+<figure class="img-figure"><img src="imgs/screenshot-sidebar.png" alt="左侧导航栏"><figcaption>左侧导航栏</figcaption></figure>
+<h3 id="主对话区">主对话区</h3>
+<div class="table-wrap"><table>
+<tr><th>区域</th><th>功能</th></tr>
+<tr><td><strong>任务标题栏</strong></td><td>显示当前任务名称，支持重命名</td></tr>
+<tr><td><strong>消息列表</strong></td><td>显示 AI 思考过程、执行步骤、输出结果</td></tr>
+<tr><td><strong>输入区</strong></td><td>输入自然语言指令，支持 <code>/技能名</code> 触发 Skill</td></tr>
+</table></div>
+<h3 id="结果面板右侧">结果面板（右侧）</h3>
+<div class="table-wrap"><table>
+<tr><th>标签页</th><th>功能</th></tr>
+<tr><td><strong>Artifacts</strong></td><td>显示 AI 生成的可交互内容（图表、网页、PPT）</td></tr>
+<tr><td><strong>所有文件</strong></td><td>本次任务生成和修改的所有文件列表</td></tr>
+<tr><td><strong>变更预览</strong></td><td>显示文件的具体修改内容（diff 视图）</td></tr>
+<tr><td><strong>文件预览</strong></td><td>直接预览生成的文件内容</td></tr>
+</table></div>
+<p>💡 结果面板可以通过标题栏的按钮切换显示/隐藏。</p>
+<hr>
+<h2 id="权限模式配置">权限模式配置</h2>
+<p><strong>📸 权限模式切换</strong>（输入区上方可切换 Ask / Plan / Craft 三种模式）</p>
+<figure class="img-figure"><img src="imgs/screenshot-modes.png" alt="权限模式切换"><figcaption>权限模式切换</figcaption></figure>
+<p>权限模式决定了 AI <strong>能碰什么、不能碰什么</strong>，是 WorkBuddy 安全机制的核心。</p>
+<h3 id="三种权限模式">三种权限模式</h3>
+<div class="table-wrap"><table>
+<tr><th>模式</th><th>权限等级</th><th>行为</th><th>典型场景</th></tr>
+<tr><td><strong>Ask</strong></td><td>最低</td><td>只回答问题，完全不碰文件</td><td>咨询、概念解释、文案起草</td></tr>
+<tr><td><strong>Plan</strong></td><td>中</td><td>先出执行计划，逐条确认后才执行</td><td>多步骤任务、文件处理</td></tr>
+<tr><td><strong>Craft</strong></td><td>最高</td><td>直接操作文件、运行代码，每步仍需你确认</td><td>批量处理、写代码</td></tr>
+</table></div>
+<h3 id="如何切换模式">如何切换模式</h3>
+<p>在<strong>输入区上方</strong>可以找到模式切换按钮，点击即可在 Ask / Plan / Craft 之间切换。</p>
+<h3 id="使用建议">使用建议</h3>
+<p><strong>日常 90% 的任务用 Plan</strong>：先计划后执行，全程可见，随时可以喊停。</p>
+<p><strong>咨询讨论用 Ask</strong>：不需要操作文件，省去不必要的确认步骤。</p>
+<p><strong>批量文件处理和写代码用 Craft</strong>：效率高，但需要盯紧每一步。</p>
+<p>⚠️ <strong>安全提示</strong>：Craft 模式下 AI 可以直接修改文件，建议在处理重要文件前<strong>手动备份</strong>，并开启高危操作二次确认。</p>
+<p><strong>📸 默认权限设置</strong>（输入区下方可切换「默认权限」/「完全访问权限」）</p>
+<figure class="img-figure"><img src="imgs/screenshot-permissions.png" alt="默认权限"><figcaption>默认权限</figcaption></figure>
+<hr>
+<h2 id="模型选择">模型选择</h2>
+<h3 id="配置路径">配置路径</h3>
+<p>点击<strong>左下角头像 → 设置 → 模型选项</strong>，即可切换模型。</p>
+<p><strong>📸 模型选择面板</strong>（支持内置模型和自定义模型）</p>
+<figure class="img-figure"><img src="imgs/screenshot-models.png" alt="模型选择"><figcaption>模型选择</figcaption></figure>
+<h3 id="模型选择对照表">模型选择对照表</h3>
+<div class="table-wrap"><table>
+<tr><th>模型</th><th>优势场景</th><th>响应速度</th><th>中文能力</th><th>推荐场景</th></tr>
+<tr><td><strong>混元</strong></td><td>日常办公、快速任务</td><td>⚡⚡⚡⚡⚡</td><td>★★★★★</td><td>日常办公（首选）</td></tr>
+<tr><td><strong>DeepSeek</strong></td><td>复杂推理、逻辑分析</td><td>⚡⚡⚡</td><td>★★★★☆</td><td>深度分析、代码推理</td></tr>
+<tr><td><strong>GLM</strong></td><td>代码任务、技术文档</td><td>⚡⚡⚡</td><td>★★★★☆</td><td>代码生成、技术写作</td></tr>
+<tr><td><strong>Kimi</strong></td><td>创意写作、长文本</td><td>⚡⚡⚡</td><td>★★★★★</td><td>公众号文章、长文创作</td></tr>
+<tr><td><strong>MiniMax</strong></td><td>多模态、图像理解</td><td>⚡⚡⚡</td><td>★★★☆☆</td><td>图文混合任务</td></tr>
+</table></div>
+<h3 id="场景推荐">场景推荐</h3>
+<div class="table-wrap"><table>
+<tr><th>使用场景</th><th>推荐模型</th><th>理由</th></tr>
+<tr><td>日常办公</td><td>混元</td><td>响应快、中文优化好、省积分</td></tr>
+<tr><td>复杂推理</td><td>DeepSeek</td><td>推理能力强</td></tr>
+<tr><td>代码任务</td><td>GLM / Kimi</td><td>代码理解能力突出</td></tr>
+<tr><td>创意写作</td><td>Kimi</td><td>文本生成质量高</td></tr>
+<tr><td>自动化定时任务（轻量）</td><td>混元 / MiniMax</td><td>省积分</td></tr>
+</table></div>
+<p>💡 <strong>省积分技巧</strong>：轻量任务（消息提炼、格式转换）用轻量模型；重度任务（代码分析、长报告）用 reasoning 模型，但频率降低到 WEEKLY。</p>
+<hr>
+<h2 id="工作空间设置">工作空间设置</h2>
+<h3 id="修改默认存储路径">修改默认存储路径</h3>
+<p><strong>默认路径在 C 盘，长期使用会爆满！</strong> 务必修改：</p>
+<p>1. 点击<strong>左下角头像 → 设置</strong> 2. 选择<strong>系统设置</strong> 3. 找到<strong>工作空间存储路径</strong> 4. 修改为非系统盘的路径（如 <code>D:\WorkBuddy-Workspace</code>）</p>
+<h3 id="工作空间与自动化">工作空间与自动化</h3>
+<p>创建自动化任务时，可以指定专属工作空间：</p>
+<ul><li>默认自动分配 <code>automation-claw-xxxx</code> 命名的工作空间</li></ul>
+<ul><li>用于存放任务执行过程和结果文件，避免文件混乱</li></ul>
+<ul><li>建议为不同自动化任务设置不同的工作目录</li></ul>
+<hr>
+<h1 id="第三篇核心功能详解">第三篇：核心功能详解</h1>
+<hr>
+<h2 id="31Skill系统技能">3.1 Skill 系统（技能）</h2>
+<h3 id="Skill是什么">Skill 是什么</h3>
+<p><strong>📸 Skill 管理界面</strong>（推荐市场 / 已安装 / SkillHub）</p>
+<figure class="img-figure"><img src="imgs/screenshot-skills.png" alt="Skill 管理界面"><figcaption>Skill 管理界面</figcaption></figure>
+<p>Skill（技能）是一份<strong>结构化的操作手册</strong>，告诉 AI 处理特定任务时该遵循什么流程、注意什么细节、产出什么格式。</p>
+<p>专家决定&quot;谁来干活&quot;，Skill 决定&quot;怎么干得更专业&quot;。</p>
+<p>WorkBuddy 的 SkillHub 技能市场已有 <strong>7 万多个社区技能</strong>，累计下载超 <strong>3000 万次</strong>。</p>
+<hr>
+<h3 id="Skill的三种创建方式">Skill 的三种创建方式</h3>
+<div class="table-wrap"><table>
+<tr><th>方式</th><th>适合人群</th><th>说明</th></tr>
+<tr><td><strong>图形化界面</strong></td><td>新手（零代码）</td><td>在 Skill 管理界面填写名称、触发词、执行动作</td></tr>
+<tr><td><strong>导入 YAML 模板</strong></td><td>有定制需求</td><td>编写标准 YAML 配置，一键导入</td></tr>
+<tr><td><strong>指令反向生成</strong></td><td>所有用户</td><td>重复 3 次相似操作后，AI 自动提示&quot;要不要保存为技能？&quot;</td></tr>
+</table></div>
+<hr>
+<h3 id="安装Skill">安装 Skill</h3>
+<p><strong>方式一：从 SkillHub 浏览安装</strong> 1. 点左侧「<strong>技能</strong>」进入 SkillHub 2. 按分类浏览或直接搜索（如搜&quot;Excel&quot;） 3. 找到需要的 Skill，点「<strong>+</strong>」安装</p>
+<p><strong>方式二：上传本地 Skill 包</strong> 1. 在 Skill 管理页面点击「<strong>添加技能</strong>」 2. 选择「<strong>上传技能</strong>」 3. 拖拽本地 <code>.zip</code> 技能包，自动完成配置</p>
+<p><strong>方式三：从 OpenClaw 社区安装</strong> &quot;帮我安装 XXX skill&quot;（WorkBuddy 会自动从推荐市场搜索并安装）</p>
+<hr>
+<h3 id="在任务中调用Skill">在任务中调用 Skill</h3>
+<p>安装后在输入框里用 <strong><code>/技能名</code></strong> 触发：</p>
+<pre><code>/xlsx 读取桌面销售数据.xlsx，按月份汇总，生成柱状图，输出到新 Excel</code></pre>
+<p>AI 会按该 Skill 定义的工作流来执行，比直接说&quot;处理 Excel&quot;靠谱得多。</p>
+<hr>
+<h3 id="官方推荐Skill部分">官方推荐 Skill（部分）</h3>
+<div class="table-wrap"><table>
+<tr><th>Skill 名称</th><th>功能</th><th>触发词示例</th></tr>
+<tr><td><code>xlsx</code></td><td>Excel 高级分析、图表生成</td><td>&quot;/xlsx 读取...&quot;</td></tr>
+<tr><td><code>pptx</code></td><td>PPT 自动制作</td><td>&quot;/pptx 根据...&quot;</td></tr>
+<tr><td><code>docx</code></td><td>Word 文档生成</td><td>&quot;/docx 写一份...&quot;</td></tr>
+<tr><td><code>pdf</code></td><td>PDF 读取、合并、拆分、转换</td><td>&quot;/pdf 提取...&quot;</td></tr>
+<tr><td><code>frontend-design</code></td><td>前端页面设计</td><td>&quot;/frontend-design...&quot;</td></tr>
+<tr><td><code>agent-browser</code></td><td>浏览器自动化</td><td>&quot;/agent-browser...&quot;</td></tr>
+<tr><td><code>khazix-writer</code></td><td>公众号长文写作（卡兹克风格）</td><td>&quot;写文章&quot;</td></tr>
+<tr><td><code>baoyu-post-to-wechat</code></td><td>发布到公众号草稿箱</td><td>&quot;发布到公众号&quot;</td></tr>
+</table></div>
+<hr>
+<h3 id="Skill管理建议">Skill 管理建议</h3>
+<p>1. <strong>不要加载过多 Skill</strong>：每个 Skill 占 100-200 字符上下文，保留最常用的 <strong>10-20 个</strong>即可 2. <strong>不用的可以关闭</strong>：在 Skill 管理页面，不用的 Skill 可以关闭（而非卸载），需要时重新启用 3. <strong>同一个操作重复 3 次以上就该封装成 Skill</strong></p>
+<hr>
+<h2 id="32专家中心Expert">3.2 专家中心（Expert）</h2>
+<h3 id="专家是什么">专家是什么</h3>
+<p><strong>📸 专家中心</strong>（精选场景 + 专家列表 + 专家团）</p>
+<figure class="img-figure"><img src="imgs/screenshot-experts.jpg" alt="专家中心"><figcaption>专家中心</figcaption></figure>
+<p>专家是给 AI <strong>加载一套专业认知框架</strong>，包含该领域的知识体系、工作习惯和输出标准。</p>
+<p><strong>关键认知</strong>：专家不是&quot;换了个提示词&quot;。你直接说&quot;你是一个财务专家&quot;和真正加载财务专家模块，输出的专业度差距很大。因为专家模块背后绑定了一整套认知框架、工具链和输出模板。</p>
+<hr>
+<h3 id="内置专家部分">内置专家（部分）</h3>
+<p>WorkBuddy 内置了 <strong>100+ 领域专家</strong>，以下是部分常用专家：</p>
+<div class="table-wrap"><table>
+<tr><th>专家名称</th><th>定位</th><th>擅长领域</th></tr>
+<tr><td><strong>Kai</strong></td><td>内容创作专家</td><td>多平台内容创作</td></tr>
+<tr><td><strong>Phoebe</strong></td><td>数据分析师</td><td>复杂数据转化为业务报告</td></tr>
+<tr><td><strong>Jude</strong></td><td>中国电商运营专家</td><td>天猫/京东/拼多多运营</td></tr>
+<tr><td><strong>Maya</strong></td><td>抖音策略师</td><td>抖音算法、爆款视频创作</td></tr>
+<tr><td><strong>Ula</strong></td><td>销售教练</td><td>销售方法论、成交率提升</td></tr>
+<tr><td><strong>Ben</strong></td><td>品牌策略师</td><td>15 年品牌战略经验</td></tr>
+<tr><td><strong>Fay</strong></td><td>小红书运营专家</td><td>小红书种草生态、高互动率内容</td></tr>
+<tr><td><strong>Tess</strong></td><td>招聘专家</td><td>人才招聘全流程管理</td></tr>
+</table></div>
+<hr>
+<h3 id="如何使用专家">如何使用专家</h3>
+<p><strong>方式一：从广场召唤</strong> 1. 点左侧「<strong>专家</strong>」进入公开广场 2. 按分类浏览或搜索 3. 点「<strong>立即召唤</strong>」激活专家</p>
+<p><strong>方式二：创建专属专家团</strong> 广场上的不够贴合时，可以自己建： 1. 用这个提示词启动：    &gt; &quot;我是小白，我想训练一个内容创作专家。请以交互式问答的形式，每次问我 1 个简单问题，提供选项引导我确认想法。明确需求后，请自动匹配最优的 Skill 和工具链，最终帮我生成能直接执行的专属专家团。&quot; 2. AI 会问你 7-10 个问题（如&quot;主要发哪个平台&quot;&quot;文风偏专业还是偏口语&quot;） 3. 答完后 AI 自动生成一套配置</p>
+<p><strong>典型专家团配置（&quot;三只虾流水线&quot;）</strong>：</p>
+<div class="table-wrap"><table>
+<tr><th>角色</th><th>职责</th></tr>
+<tr><td>选题研究员</td><td>挖掘选题、收集素材</td></tr>
+<tr><td>初稿撰写</td><td>生成文章初稿</td></tr>
+<tr><td>标题优化</td><td>优化标题吸引力</td></tr>
+<tr><td>排版校对</td><td>格式排版与内容校对</td></tr>
+</table></div>
+<hr>
+<h3 id="Skillvs专家vs专家团">Skill vs 专家 vs 专家团</h3>
+<div class="table-wrap"><table>
+<tr><th>维度</th><th>Skill</th><th>专家（Agent 型）</th><th>专家团（Team 型）</th></tr>
+<tr><td><strong>组成关系</strong></td><td>工具能力：让 AI 能做某件事</td><td>AI 顾问：懂某个领域的 AI 角色</td><td>AI 协作团队：自动拆解、并行执行、完整交付</td></tr>
+<tr><td><strong>怎么选</strong></td><td>需要 AI 具备某种工具能力</td><td>有一个明确的单点问题</td><td>任务复杂，需要多角色配合</td></tr>
+</table></div>
+<ul><li><strong>Skill</strong> = 能力</li></ul>
+<ul><li><strong>专家</strong> = 能力 + 经验</li></ul>
+<ul><li><strong>专家团</strong> = 多位专家 + 协作流程</li></ul>
+<hr>
+<h2 id="33记忆系统Memory">3.3 记忆系统（Memory）</h2>
+<h3 id="记忆是什么">记忆是什么</h3>
+<p>记忆让 AI <strong>越用越懂你</strong>。默认情况下每次新建对话，AI 对你一无所知。记忆系统解决了这个问题。</p>
+<hr>
+<h3 id="三层记忆架构">三层记忆架构</h3>
+<div class="table-wrap"><table>
+<tr><th>层级</th><th>范围</th><th>存储位置</th><th>用途</th></tr>
+<tr><td><strong>Cloud Memory</strong></td><td>跨项目，跟随账号</td><td>服务器（自动注入，只读）</td><td>用户长期画像、基础偏好</td></tr>
+<tr><td><strong>User-level Local</strong></td><td>所有项目</td><td><code>~/.workbuddy/MEMORY.md</code></td><td>用户级别的通用规则</td></tr>
+<tr><td><strong>Workspace</strong></td><td>当前项目</td><td><code>{workspace}/.workbuddy/memory/</code></td><td>项目上下文、历史决策</td></tr>
+</table></div>
+<hr>
+<h3 id="WorkspaceMemory文件结构">Workspace Memory 文件结构</h3>
+<pre><code>{workspace}/.workbuddy/memory/
+├── MEMORY.md          # 长期项目笔记（精选）
+└── YYYY-MM-DD.md     # 每日工作日志（追加式）</code></pre>
+<hr>
+<h3 id="如何管理记忆">如何管理记忆</h3>
+<p><strong>方式一：自动生成</strong> 1. 打开<strong>设置</strong> 2. 开启「<strong>生成对话记忆</strong>」 3. AI 会自动从每次对话中提取关键信息写进记忆文件</p>
+<p><strong>方式二：直接对话管理</strong></p>
+<pre><code>&quot;任何项目开始时先思考，然后制定计划，最后才执行&quot;
+&quot;不要废话，回答要简明扼要&quot;
+&quot;不要造假，不要使用过时的数据&quot;</code></pre>
+<p><strong>方式三：手动编辑</strong> 直接编辑 <code>~/.workbuddy/MEMORY.md</code> 或工作区下的记忆文件。</p>
+<hr>
+<h3 id="记忆使用建议">记忆使用建议</h3>
+<p>1. <strong>控制在 20 条以内</strong>：每条记忆都会注入提示词、消耗 Token。记忆过多会分散模型注意力 2. <strong>每周清理一次</strong>：翻一下 <code>MEMORY.md</code>，删掉过时信息 3. <strong>当前局限</strong>：所有项目共享同一套记忆，没有项目级隔离。做多个项目时 AI 可能把 A 项目的偏好带到 B 项目里，需要留意</p>
+<hr>
+<h2 id="34自动化Automation">3.4 自动化（Automation）</h2>
+<h3 id="自动化是什么">自动化是什么</h3>
+<p>自动化的本质是 <strong>定时触发器 + 任务编排</strong>。你设定好什么时间做什么事，到点自动执行。</p>
+<p><strong>核心价值</strong>：把&quot;你每天都要做但不想做&quot;的事，变成&quot;AI 定时做你只需要看&quot;的事。</p>
+<hr>
+<h3 id="入口位置">入口位置</h3>
+<p>客户端<strong>左侧菜单 → Automations（自动化）</strong> 面板。</p>
+<p>点击后可以看到三个操作：</p>
+<ul><li><strong>Create</strong>：新建一个自动化任务</li></ul>
+<ul><li><strong>View</strong>：查看已有任务的详细配置</li></ul>
+<ul><li><strong>List</strong>：列出所有自动化任务的状态概览</li></ul>
+<hr>
+<h3 id="创建自动化字段说明">创建自动化：字段说明</h3>
+<div class="table-wrap"><table>
+<tr><th>字段</th><th>说明</th><th>示例</th></tr>
+<tr><td><strong>Name</strong></td><td>任务名称，方便识别</td><td>&quot;每日日报生成&quot;</td></tr>
+<tr><td><strong>Prompt</strong></td><td>AI 执行的具体指令</td><td>&quot;读取飞书群昨天消息，提炼关键进展，生成日报&quot;</td></tr>
+<tr><td><strong>Schedule Type</strong></td><td><code>recurring</code>（周期）或 <code>once</code>（一次性）</td><td>日报选 <code>recurring</code></td></tr>
+<tr><td><strong>RRULE</strong></td><td>RFC 5545 格式的周期规则</td><td>每天早上 9 点 → <code>FREQ=DAILY;BYHOUR=9;BYMINUTE=0</code></td></tr>
+<tr><td><strong>scheduledAt</strong></td><td>一次性任务的执行时间（ISO 8601）</td><td><code>2026-07-10T15:00</code></td></tr>
+<tr><td><strong>Workspace（CWD）</strong></td><td>工作目录路径</td><td><code>/Users/xxx/projects/daily-report</code></td></tr>
+<tr><td><strong>Status</strong></td><td><code>ACTIVE</code> 或 <code>PAUSED</code></td><td>先设 <code>ACTIVE</code></td></tr>
+<tr><td><strong>Expert ID</strong></td><td>可选，指定专家来执行</td><td>需要数据分析可以指定对应专家</td></tr>
+<tr><td><strong>Model ID</strong></td><td>可选，指定模型</td><td>重度推理选 <code>reasoning</code>，省积分选 <code>default</code></td></tr>
+<tr><td><strong>validFrom / validUntil</strong></td><td>可选，任务有效期</td><td>项目期间运行，结束后自动停止</td></tr>
+</table></div>
+<hr>
+<h3 id="常见周期规则RRULE">常见周期规则（RRULE）</h3>
+<div class="table-wrap"><table>
+<tr><th>效果</th><th>RRULE 写法</th></tr>
+<tr><td>每天早上 9 点</td><td><code>FREQ=DAILY;BYHOUR=9;BYMINUTE=0</code></td></tr>
+<tr><td>每周一早上 10 点</td><td><code>FREQ=WEEKLY;BYDAY=MO;BYHOUR=10</code></td></tr>
+<tr><td>每月 1 号上午 8 点</td><td><code>FREQ=MONTHLY;BYMONTHDAY=1;BYHOUR=8</code></td></tr>
+<tr><td>每小时</td><td><code>FREQ=HOURLY</code></td></tr>
+<tr><td>工作日每天 9 点</td><td><code>FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=9</code></td></tr>
+</table></div>
+<p>⚠️ RRULE 里的时间用的是你<strong>本地时区</strong>，不需要手动转换 UTC。</p>
+<hr>
+<h3 id="快速创建方式">快速创建方式</h3>
+<p>最简单的是<strong>直接说人话</strong>：</p>
+<pre><code>&quot;每天下午 18:00 帮我生成今日工作日报&quot;
+&quot;每周日晚上 22:00 汇总本周数据，生成周报初稿&quot;
+&quot;每天早上 9:00 抓取 AI 行业资讯生成早报&quot;</code></pre>
+<p>AI 会自动识别时间、频率和任务内容，在后台创建定时任务。</p>
+<hr>
+<h3 id="自动化踩坑记录">自动化踩坑记录</h3>
+<div class="table-wrap"><table>
+<tr><th>坑</th><th>原因</th><th>解决方法</th></tr>
+<tr><td>Prompt 写得太模糊，AI 跑偏</td><td>没指定输入来源和输出格式</td><td>Prompt 里必须包含输入来源、输出格式、具体字段</td></tr>
+<tr><td>一次性任务忘了设 scheduledAt</td><td>漏填字段，任务永不触发</td><td>once 类型 → 必填 scheduledAt</td></tr>
+<tr><td>高频任务消耗大量积分</td><td><code>FREQ=HOURLY</code> 一天跑 24 次</td><td>日常任务用 <code>FREQ=DAILY</code>，最多一天一次</td></tr>
+<tr><td>工作目录设错了，文件找不到</td><td>CWD 设成了 <code>/tmp</code></td><td>CWD 设专门的持久工作目录</td></tr>
+<tr><td>客户端退了，定时任务不触发</td><td>需要客户端保持运行</td><td>保持电脑开机且 WorkBuddy 运行，或配置锁屏远程</td></tr>
+</table></div>
+<hr>
+<h3 id="省积分技巧">省积分技巧</h3>
+<div class="table-wrap"><table>
+<tr><th>任务类型</th><th>推荐模型</th><th>消耗估算</th><th>频率建议</th></tr>
+<tr><td>消息提炼 / 格式转换</td><td>轻量模型（MiniMax / GLM）</td><td>~20-50/次</td><td>DAILY</td></tr>
+<tr><td>简单数据汇总</td><td>default</td><td>~50-100/次</td><td>DAILY</td></tr>
+<tr><td>技术调研 / 深度分析</td><td>reasoning</td><td>~200-500/次</td><td>WEEKLY</td></tr>
+<tr><td>代码审查</td><td>reasoning</td><td>~100-300/次</td><td>WEEKLY</td></tr>
+</table></div>
+<hr>
+<h2 id="35连接器ConnectorMCP">3.5 连接器（Connector / MCP）</h2>
+<h3 id="连接器是什么">连接器是什么</h3>
+<p><strong>📸 连接器面板</strong>（腾讯问卷、钉钉、飞书、企业微信等一键连接）</p>
+<figure class="img-figure"><img src="imgs/screenshot-connectors.png" alt="连接器面板"><figcaption>连接器面板</figcaption></figure>
+<p>连接器是 WorkBuddy <strong>与外部系统的桥梁</strong>，基于标准化协议（MCP，Model Context Protocol）打通跨平台操作。</p>
+<p>MCP 是 AI 的&quot;USB 接口&quot;——可插拔、可组合、可扩展。</p>
+<hr>
+<h3 id="MCP配置级别">MCP 配置级别</h3>
+<div class="table-wrap"><table>
+<tr><th>级别</th><th>适用场景</th><th>配置文件路径</th></tr>
+<tr><td><strong>用户级</strong></td><td>配置一次，所有项目复用</td><td><code>~/.workbuddy/mcp.json</code></td></tr>
+<tr><td><strong>项目级</strong></td><td>仅当前项目生效</td><td><code>&lt;项目目录&gt;/.workbuddy/mcp.json</code></td></tr>
+</table></div>
+<p>支持为不同项目配置独立的 MCP 服务，实现<strong>项目级外部服务隔离</strong>。</p>
+<hr>
+<h3 id="内置连接器v421">内置连接器（v4.21+）</h3>
+<p>WorkBuddy 首批内置以下连接器，支持一键授权绑定：</p>
+<h4 id="腾讯文档连接器">腾讯文档连接器</h4>
+<p><strong>配置方式</strong>：左侧导航栏点击「<strong>资料库</strong>」→ 授权绑定腾讯文档账号</p>
+<p><strong>核心能力</strong>：</p>
+<ul><li>AI 直接读取腾讯文档云端资料，<strong>无需下载上传</strong></li></ul>
+<ul><li>处理完一键回存，保留原格式、图表、复杂表格</li></ul>
+<ul><li>从「资料库」选中文档（支持自然语言语义搜索，无需记文件名）</li></ul>
+<p><strong>场景示例</strong>：</p>
+<pre><code>&quot;找到那份 AI 发展历程报告，提炼核心要点&quot;
+&quot;基于这份季度规划，生成 5 页汇报 PPT 大纲&quot;
+&quot;读取本周工作台账，生成周报，保存回腾讯文档&quot;</code></pre>
+<h4 id="QQ邮箱连接器">QQ 邮箱连接器</h4>
+<p><strong>配置步骤（5 步完成）</strong>： 1. 左侧导航栏点击「<strong>连接器</strong>」→ 找到 QQ 邮箱卡片 → 点击「<strong>+</strong>」 2. 用 QQ 邮箱 App（≥7.1.5）扫描系统跳转的授权二维码 3. 手机端确认权限（账号信息 / 读取邮件 / 发送邮件 / 可选删除邮件） 4. 手机端显示「授权成功」 5. 回到 WorkBuddy，QQ 邮箱卡片旁出现<strong>绿色圆点</strong>，连接就绪</p>
+<p><strong>核心功能</strong>：</p>
+<div class="table-wrap"><table>
+<tr><th>功能分类</th><th>指令示例</th></tr>
+<tr><td>邮件收取</td><td>&quot;帮我收邮件&quot; / &quot;查看最近一周的邮件&quot;</td></tr>
+<tr><td>邮件阅读</td><td>&quot;读取第 3 封邮件的正文&quot;</td></tr>
+<tr><td>邮件搜索</td><td>&quot;找一下上周那个关于预算调整的邮件&quot;</td></tr>
+<tr><td>邮件摘要</td><td>&quot;帮我看看今天有什么重要邮件，做个摘要&quot;</td></tr>
+<tr><td>邮件发送</td><td>&quot;帮我写一封给客户的项目延期说明邮件，语气正式&quot;</td></tr>
+<tr><td>邮件分类</td><td>&quot;把过去一个月的邮件按客户/内部/通知三类整理&quot;</td></tr>
+<tr><td>自动化工作流</td><td>&quot;每天 8:30 检查邮箱，把重要邮件摘要发到我微信&quot;</td></tr>
+</table></div>
+<p><strong>离线邮件处理</strong>：支持 <code>.eml</code> / <code>.mbox</code> / <code>.pst</code> 格式邮件文件本地解析，所有操作均在本地完成，不发起网络请求，适合高保密场景。</p>
+<h4 id="腾讯乐享连接器">腾讯乐享连接器</h4>
+<p><strong>配置步骤（5 步完成）</strong>： 1. 「连接器」页面找到腾讯乐享卡片 → 点击「<strong>+</strong>」 2. 登录乐享（支持微信 / 手机号 / 企业微信登录） 3. 确认授权（访问知识库、搜索/查询内容、创建与管理内容权限） 4. 页面显示「Authentication Successful」 5. 回到 WorkBuddy，卡片旁出现<strong>绿色圆点</strong>，连接就绪</p>
+<p><strong>核心功能</strong>：搜索、创建和管理乐享知识库文档，支持导入 Markdown、按标签整理内容、追踪团队文档更新动态。</p>
+<hr>
+<h3 id="自定义连接器">自定义连接器</h3>
+<p>点击连接器管理页面右上角「<strong>自定义连接器</strong>」按钮，按引导配置 MCP 连接器。</p>
+<p><strong>当前社区已支持的第三方服务</strong>：</p>
+<div class="table-wrap"><table>
+<tr><th>服务</th><th>连接方式</th><th>主要能力</th></tr>
+<tr><td><strong>Notion</strong></td><td>MCP 连接器</td><td>读写页面、数据库查询</td></tr>
+<tr><td><strong>Wolai</strong></td><td>MCP 连接器</td><td>读写文档、块级操作</td></tr>
+<tr><td><strong>Obsidian</strong></td><td>Skill 插件</td><td>本地笔记读写、搜索</td></tr>
+<tr><td><strong>滴答清单</strong></td><td>MCP 连接器</td><td>任务管理、待办同步</td></tr>
+<tr><td><strong>Flomo</strong></td><td>MCP 连接器</td><td>笔记记录、标签管理</td></tr>
+<tr><td><strong>GitHub</strong></td><td>MCP 连接器</td><td>仓库操作、PR/Issue 管理</td></tr>
+<tr><td><strong>飞书</strong></td><td>MCP 连接器</td><td>云文档读写、多维表格</td></tr>
+<tr><td><strong>企业微信</strong></td><td>MCP 连接器</td><td>消息推送、群机器人</td></tr>
+</table></div>
+<hr>
+<h3 id="MCP配置示例">MCP 配置示例</h3>
+<p><strong>示例 1：企业微信机器人</strong></p>
+<pre><code class="language-json">{
+  &quot;mcpServers&quot;: {
+    &quot;wecom&quot;: {
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [&quot;wecom-bot-mcp-server&quot;],
+      &quot;env&quot;: {
+        &quot;WECOM_WEBHOOK_URL&quot;: &quot;your-webhook-url&quot;
+      }
+    }
+  }
+}</code></pre>
+<p><strong>示例 2：GitHub MCP</strong></p>
+<pre><code class="language-json">{
+  &quot;mcpServers&quot;: {
+    &quot;github&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [&quot;-y&quot;, &quot;@modelcontextprotocol/server-github&quot;],
+      &quot;env&quot;: {
+        &quot;GITHUB_PERSONAL_ACCESS_TOKEN&quot;: &quot;ghp_xxxxxxxxxxxx&quot;
+      }
+    }
+  }
+}</code></pre>
+<p>配置完成后，状态：<strong>🟢 绿色 = 连接成功</strong>，<strong>🔴 红色 = 配置异常</strong>。</p>
+<hr>
+<h2 id="36助理远程操控">3.6 助理（远程操控）</h2>
+<h3 id="助理是什么">助理是什么</h3>
+<p>助理是一个<strong>遥控器</strong>：在手机上发一条消息，电脑上的 WorkBuddy 自动执行任务，执行完结果回复到你手机上。</p>
+<p>支持绑定：微信、QQ、飞书、钉钉。</p>
+<p><strong>📸 WorkBuddy 云上虾（微信小程序）</strong></p>
+<p>扫码绑定后，在手机微信中即可远程操控电脑上的 WorkBuddy。</p>
+<figure class="img-figure"><img src="imgs/screenshot-assistant.png" alt="助理-微信小程序"><figcaption>助理-微信小程序</figcaption></figure>
+<hr>
+<h3 id="配置方式">配置方式</h3>
+<p>1. 打开 WorkBuddy，点击<strong>头像 → 设置 → Claw 设置</strong> 2. 选择想绑定的通讯工具 3. 按提示完成绑定（通常需要扫码或授权） 4. 绑定完成后，在对应的通讯工具中找到 WorkBuddy 机器人 5. 发送指令给机器人，它会远程调度你电脑上的 WorkBuddy 执行任务</p>
+<hr>
+<h3 id="助理任务vs普通任务">助理任务 vs 普通任务</h3>
+<div class="table-wrap"><table>
+<tr><th>对比项</th><th>普通任务</th><th>助理（远程）</th></tr>
+<tr><td><strong>工作目录</strong></td><td>自由指定</td><td>固定使用助理专属文件夹</td></tr>
+<tr><td><strong>新建对话</strong></td><td>支持多个并行任务</td><td>仅一个会话，远程指令集中处理</td></tr>
+<tr><td><strong>上下文管理</strong></td><td>可清空历史重新开始</td><td>保留完整对话历史，不可清空</td></tr>
+<tr><td><strong>适用场景</strong></td><td>坐在电脑前操作</td><td>外出、通勤、不在电脑旁</td></tr>
+</table></div>
+<p><strong>简单说</strong>：本地操作用主界面的普通任务，远程触发用助理。</p>
+<hr>
+<h3 id="注意事项">注意事项</h3>
+<p>1. <strong>电脑必须保持开机</strong>且保持 WorkBuddy 的运行，休眠了就收不到消息（可以打开锁屏远程功能） 2. 助理页面可以查看远程任务的完整执行记录，包括思考过程、操作步骤、生成文件和最终结果 3. <strong>建议限制远程操控权限</strong>，仅允许个人微信/QQ 发送指令</p>
+<hr>
+<h2 id="37项目与多工作区管理">3.7 项目与多工作区管理</h2>
+<h3 id="工作空间Workspace">工作空间（Workspace）</h3>
+<p>WorkBuddy 以<strong>工作空间</strong>为单位管理任务和文件。每个工作空间有独立的：</p>
+<ul><li>对话历史</li></ul>
+<ul><li>生成的文件</li></ul>
+<ul><li>Workspace Memory（项目记忆）</li></ul>
+<ul><li>MCP 配置（项目级）</li></ul>
+<hr>
+<h3 id="多工作区使用建议">多工作区使用建议</h3>
+<div class="table-wrap"><table>
+<tr><th>场景</th><th>建议</th></tr>
+<tr><td>多个项目同时推进</td><td>为每个项目创建独立工作空间</td></tr>
+<tr><td>工作和个人项目分离</td><td>两个独立工作空间</td></tr>
+<tr><td>自动化任务</td><td>指定专属工作空间（默认 <code>automation-claw-xxxx</code>）</td></tr>
+</table></div>
+<hr>
+<h3 id="本地文件权限管理">本地文件权限管理</h3>
+<p>初始化配置时<strong>仅勾选工作相关目录</strong>（桌面、文档、下载），<strong>禁止授权系统盘、隐私文件夹</strong>。</p>
+<p>未授权的文件夹无法被 WorkBuddy 读取，从权限层面隔离工作区和非工作区文件。</p>
+<hr>
+<h2 id="38结果面板与文件管理">3.8 结果面板与文件管理</h2>
+<h3 id="结果面板右侧">结果面板（右侧）</h3>
+<p>每次任务执行后，右侧结果面板会自动展示交付物：</p>
+<div class="table-wrap"><table>
+<tr><th>标签页</th><th>功能</th></tr>
+<tr><td><strong>Artifacts</strong></td><td>显示 AI 生成的可交互内容（图表、网页、PPT）</td></tr>
+<tr><td><strong>所有文件</strong></td><td>本次任务生成和修改的所有文件列表</td></tr>
+<tr><td><strong>变更预览</strong></td><td>显示文件的具体修改内容（diff 视图）</td></tr>
+<tr><td><strong>文件预览</strong></td><td>直接预览生成的文件内容</td></tr>
+</table></div>
+<hr>
+<h3 id="文件管理建议">文件管理建议</h3>
+<p>1. <strong>指定统一的输出目录</strong>：避免文件散落在各处 2. <strong>重要文件手动备份</strong>：AI 生成的文件建议人工验收后再使用 3. <strong>定期清理临时文件</strong>：自动化任务产生的临时文件需手动确认删除</p>
+<hr>
+<h1 id="第四篇标准工作流">第四篇：标准工作流</h1>
+<h2 id="从需求到交付的完整链路">从需求到交付的完整链路</h2>
+<p>一个完整的 WorkBuddy 工作流，通常包含以下步骤：</p>
+<pre><code>需求输入
+    ↓
+模式选择（Ask / Plan / Craft）
+    ↓
+任务理解（AI 分析需求）
+    ↓
+Skill / 专家匹配（自动加载）
+    ↓
+执行计划（读取上下文、制定步骤）
+    ↓
+任务执行（调用工具、修改文件、生成内容）
+    ↓
+结果验证（检查输出、运行测试）
+    ↓
+交付（保存文件、推送到外部服务）
+    ↓
+记忆更新（自动记录到 Memory）</code></pre>
+<hr>
+<h3 id="第一步需求输入">第一步：需求输入</h3>
+<p>你可以用自然语言描述需求，不需要严格的格式。</p>
+<p><strong>好的需求描述示例</strong>：</p>
+<div class="table-wrap"><table>
+<tr><th>模糊 ❌</th><th>具体 ✅</th></tr>
+<tr><td>&quot;帮我写个周报&quot;</td><td>&quot;汇总本周会议纪要和任务完成情况，按「本周成果/问题与风险/下周计划」三段写周报，保存到桌面&quot;</td></tr>
+<tr><td>&quot;分析这些数据&quot;</td><td>&quot;读取 D 盘 sales_06.xlsx，按地区汇总销售额，生成柱状图，输出分析结论&quot;</td></tr>
+<tr><td>&quot;处理这些文件&quot;</td><td>&quot;把桌面「Q2销售数据」里所有 Excel 合并，生成柱状图 + 分析报告&quot;</td></tr>
+</table></div>
+<p><strong>需求描述四要素</strong>： 1. <strong>输入来源</strong>：从哪读数据（文件路径、飞书群、网址……） 2. <strong>输出格式</strong>：Markdown？表格？固定模板？ 3. <strong>具体字段</strong>：要提取哪些信息、按什么顺序排列 4. <strong>保存位置</strong>：输出到哪（桌面、腾讯文档、指定路径……）</p>
+<hr>
+<h3 id="第二步模式选择">第二步：模式选择</h3>
+<p>在输入区上方选择工作模式：</p>
+<div class="table-wrap"><table>
+<tr><th>模式</th><th>什么时候用</th></tr>
+<tr><td><strong>Ask</strong></td><td>咨询、概念解释、不需要操作文件</td></tr>
+<tr><td><strong>Plan</strong></td><td>多步骤任务、文件处理（推荐日常 90% 场景）</td></tr>
+<tr><td><strong>Craft</strong></td><td>批量文件处理、写代码（需盯紧）</td></tr>
+</table></div>
+<p>💡 <strong>进阶</strong>：在 Memory 中写入&quot;任何项目开始时先思考，然后制定计划，最后才执行&quot;，让 Plan 模式成为默认行为。</p>
+<hr>
+<h3 id="第三步Skill专家匹配">第三步：Skill / 专家匹配</h3>
+<p>WorkBuddy 会自动：</p>
+<ul><li>根据触发词加载对应 Skill</li></ul>
+<ul><li>根据任务领域建议召唤对应专家</li></ul>
+<p><strong>你可以主动指定</strong>：</p>
+<pre><code>&quot;用 xlsx skill 处理这个文件&quot;
+&quot;召唤 Phoebe 专家，帮我分析这份数据&quot;
+&quot;加载 code-review Skill，然后执行以下任务...&quot;</code></pre>
+<hr>
+<h3 id="第四步执行计划">第四步：执行计划</h3>
+<p>Plan 模式下，AI 会先制定执行计划，再开始动手。</p>
+<p>计划通常包括： 1. 需要读取哪些文件 2. 执行步骤按顺序列出 3. 预期交付物是什么 4. 有哪些风险点需要注意</p>
+<p><strong>你可以</strong>：</p>
+<ul><li>确认计划，让 AI 开始执行</li></ul>
+<ul><li>修改计划，调整步骤或范围</li></ul>
+<ul><li>要求先小范围验证，再全面执行</li></ul>
+<hr>
+<h3 id="第五步任务执行">第五步：任务执行</h3>
+<p>WorkBuddy 按照计划执行任务，期间你可以：</p>
+<ul><li><strong>实时查看进度</strong>：AI 会告诉你当前在执行哪一步</li></ul>
+<ul><li><strong>中途介入</strong>：如果发现方向不对，随时喊停</li></ul>
+<ul><li><strong>提供补充信息</strong>：如果执行过程中发现需要额外信息，AI 会主动问你</li></ul>
+<hr>
+<h3 id="第六步结果验证">第六步：结果验证</h3>
+<p>任务执行完成后，WorkBuddy 会： 1. 展示执行结果（文件内容、生成的内容、运行的命令输出……） 2. 邀请你验证结果是否符合预期 3. 如果有问题，根据反馈进行修正</p>
+<p>⚠️ <strong>重要</strong>：不要信任 AI 说的&quot;完成了&quot;。让它自检，关键参数（尺寸、格式、数量）亲自验证。</p>
+<hr>
+<h3 id="第七步交付与记忆更新">第七步：交付与记忆更新</h3>
+<p>确认结果无误后，WorkBuddy 会： 1. 将结果交付到指定位置（保存文件、发送到腾讯文档、推送到飞书群……） 2. <strong>自动更新 Workspace Memory</strong>，记录本次任务的关键信息 3. 如果任务有可复用的 Prompt 或规则，建议更新到项目文档</p>
+<hr>
+<h2 id="WorkBuddy任务模板库">WorkBuddy 任务模板库</h2>
+<p>前面讲的是标准工作流。这一节直接放一些常用模板，方便以后复制使用。</p>
+<p><strong>不用每次重新想 Prompt，直接按场景复制，然后填入自己的需求。</strong></p>
+<hr>
+<h3 id="数据处理模板">数据处理模板</h3>
+<pre><code>读取【文件路径】，按【分类字段】汇总【数值字段】，
+生成柱状图，
+输出为 Excel 文件，保存至【输出路径】。
+
+要求：
+1. 按月份排序
+2. 图表标题为&quot;【标题】&quot;
+3. 包含数据来源说明</code></pre>
+<hr>
+<h3 id="日报周报生成模板">日报 / 周报生成模板</h3>
+<pre><code>读取【数据来源，如：飞书群 / Git 仓库 / 会议纪要文件夹】，
+提取以下信息并生成【日报 / 周报】：
+
+1. 【已完成的事项（标注负责人）】
+2. 【遇到的阻塞问题】
+3. 【今天/本周计划做的事】
+
+输出格式：
+## 【日报 / 周报】- [日期]
+### 已完成
+- [事项1]（负责人：XXX）
+### 阻塞问题
+- [问题描述]
+### 今日计划
+- [计划事项]
+
+将报告保存为 Markdown 文件，文件名格式：【类型】-YYYY-MM-DD.md</code></pre>
+<hr>
+<h3 id="文件批量处理模板">文件批量处理模板</h3>
+<pre><code>把【目标文件夹】里所有【文件类型，如：PDF / Word / Excel】，
+按【分类规则，如：按月份 / 按类型 / 按大小】分类，
+移动到【目标文件夹】对应子文件夹。
+
+要求：
+1. 先列出所有文件，确认后再执行移动
+2. 移动完成后生成处理报告
+3. 报告包含：处理文件数、跳过的文件、错误信息</code></pre>
+<hr>
+<h3 id="内容创作模板">内容创作模板</h3>
+<pre><code>请帮我创作一篇【平台，如：公众号 / 小红书 / 抖音文案】内容：
+
+【文章主题】：
+【目标受众】：
+【核心观点 / 卖点】：
+【字数要求】：
+【风格要求】：
+【是否需要配图】：
+
+请按以下流程执行：
+1. 分析平台和受众特点
+2. 产出初稿
+3. 自检（去 AI 味、符合平台调性、无事实错误）
+4. 输出最终版本</code></pre>
+<hr>
+<h3 id="合同文档审查模板">合同 / 文档审查模板</h3>
+<pre><code>请审查这份【文档类型，如：服务合同 / PRD 文档】，
+重点关注：
+
+1. 【审查要点1，如：违约责任条款是否对等】
+2. 【审查要点2，如：知识产权归属是否清晰】
+3. 【审查要点3，如：付款条件和时间节点是否合理】
+
+用红黄绿三级标注风险，给出修改建议。
+审查完成后，将结果整理成正式审查报告，保存为 PDF。</code></pre>
+<hr>
+<h3 id="自动化任务模板">自动化任务模板</h3>
+<pre><code>帮我创建一个自动化任务：
+
+【任务名称】：
+【执行频率，如：每天早上 9 点 / 每周五 17 点】：
+【具体做什么】：
+【数据来源】：
+【输出格式】：
+【推送方式，如：保存到本地 / 发送到飞书群 / 微信通知】：
+
+请帮我配置，配置完成后向我确认。</code></pre>
+<hr>
+<h1 id="第五篇实战案例库">第五篇：实战案例库</h1>
+<hr>
+<h2 id="实战案例一每日办公自动化流水线">实战案例一：每日办公自动化流水线</h2>
+<h3 id="场景描述">场景描述</h3>
+<p>每天到公司要做的三件事：翻飞书群提炼项目进展、查看 Git 提交记录、浏览技术新闻。<strong>40 分钟 → 0 分钟</strong>，AI 定时帮你干完。</p>
+<hr>
+<h3 id="执行步骤">执行步骤</h3>
+<p><strong>第一步：手动跑通日报生成</strong></p>
+<p>在 WorkBuddy 对话中输入（Plan 模式）：</p>
+<p>读取飞书群「XX项目组」最近 24 小时的消息， 提取以下信息并生成日报： 1. 昨天完成的事项（标注负责人） 2. 遇到的阻塞问题 3. 今天计划做的事</p>
+<p>输出格式：</p>
+<h2 id="日报-日期">日报 - [日期]</h2>
+<h3 id="已完成">已完成</h3>
+<h3 id="阻塞问题">阻塞问题</h3>
+<h3 id="今日计划">今日计划</h3>
+<p>将日报保存为 Markdown 文件， 文件名格式：daily-report-YYYY-MM-DD.md</p>
+<p>确认输出符合预期后，进入第二步。</p>
+<p><strong>第二步：转自动化</strong></p>
+<p>直接说人话：</p>
+<p>&quot;每天早上 9:00 自动执行上面的日报生成任务，工作目录设为 <code>/Users/xxx/WorkBuddy-Workspace/daily-reports</code>&quot;</p>
+<p>AI 会自动创建自动化任务，RRULE 为 <code>FREQ=DAILY;BYHOUR=9;BYMINUTE=0</code>。</p>
+<p><strong>第三步：验证</strong></p>
+<p>设好后第二天检查是否准时执行。没执行大概率是电脑休眠了（<strong>笔记本合盖休眠了也不行</strong>）。</p>
+<hr>
+<h3 id="效果">效果</h3>
+<p>每天早上 9 点自动生成一份结构化日报，到公司直接看文件就行。<strong>40 分钟 → 0 分钟</strong>。</p>
+<hr>
+<h2 id="实战案例二数据分析与报告生成">实战案例二：数据分析与报告生成</h2>
+<h3 id="场景描述">场景描述</h3>
+<p>你有一份销售数据 Excel，需要按地区汇总、生成图表、输出分析报告，并发送到企业微信群。</p>
+<hr>
+<h3 id="执行步骤">执行步骤</h3>
+<p><strong>第一步：上传数据文件</strong></p>
+<p>将 Excel 文件放到工作目录，或在对话中提供文件路径：</p>
+<p>&quot;读取 <code>D:/销售数据/2026Q2.xlsx</code>， 按地区汇总销售额和订单量， 生成柱状图 + 折线图， 输出分析结论， 最终保存为：<code>2026Q2销售分析报告.xlsx</code> 和 <code>2026Q2销售分析报告.md</code>&quot;</p>
+<p>（建议在 Plan 模式执行，先确认分析维度）</p>
+<p><strong>第二步：召唤数据分析专家</strong></p>
+<p>&quot;召唤 Phoebe 专家，帮我完成上面的数据分析任务。&quot;</p>
+<p>Phoebe 会按数据分析师的专业框架执行：数据清洗 → 指标计算 → 可视化 → 结论输出。</p>
+<p><strong>第三步：推送到企业微信</strong></p>
+<p>&quot;把生成的报告文件发送到企业微信群「XX项目组」&quot;</p>
+<p>如果配置了企业微信 MCP 连接器，WorkBuddy 会自动完成推送。</p>
+<hr>
+<h3 id="关键要点">关键要点</h3>
+<p>1. <strong>数据文件用绝对路径</strong>：不要用相对路径 2. <strong>先手动跑通，再转自动化</strong>：别一上来就建定时任务 3. <strong>关键数字亲自验证</strong>：AI 会说&quot;已生成柱状图&quot;，实际图表是否正确需要人工确认</p>
+<hr>
+<h2 id="实战案例三内容创作全流程">实战案例三：内容创作全流程</h2>
+<h3 id="场景描述">场景描述</h3>
+<p>你需要生产一篇公众号文章，并且希望从写作到发布一气呵成。</p>
+<hr>
+<h3 id="执行步骤">执行步骤</h3>
+<p><strong>第一步：召唤内容创作专家</strong></p>
+<p>&quot;召唤 Kai 专家（内容创作专家）&quot;</p>
+<p><strong>第二步：输入创作需求</strong></p>
+<p>&quot;请写一篇公众号文章： 【文章主题】：AI Agent 如何改变办公方式 【目标受众】：办公人群，有一定技术背景 【核心观点】：AI Agent 不是聊天工具，是执行助手 【字数要求】：1200-1500 字 【风格要求】：专业但不学术，有具体案例&quot;</p>
+<p><strong>第三步：配图</strong></p>
+<p>&quot;为这篇文章生成 3 张配图，风格：warm/scene&quot;</p>
+<p>（如果安装了 <code>baoyu-article-illustrator</code> Skill）</p>
+<p><strong>第四步：发布</strong></p>
+<p>&quot;发布到公众号草稿箱，排版用 simple/blue&quot;</p>
+<p>（如果配置了微信凭证且安装了 <code>baoyu-post-to-wechat</code> Skill）</p>
+<hr>
+<h3 id="效果">效果</h3>
+<ul><li>✅ 文章正文：约 1200-1500 字，专业风格</li></ul>
+<ul><li>✅ 配图：3 张，尺寸适配公众号</li></ul>
+<ul><li>✅ 公众号草稿箱：已存在该文章，排版正确</li></ul>
+<hr>
+<h2 id="实战案例四代码审查自动化">实战案例四：代码审查自动化</h2>
+<h3 id="场景描述">场景描述</h3>
+<p>每个工作日早上，自动检查 Git 仓库中未 Review 的 PR/提交，生成代码审查报告。</p>
+<hr>
+<h3 id="执行步骤">执行步骤</h3>
+<p><strong>第一步：创建 Code Review Skill</strong></p>
+<p>在 <code>~/.workbuddy/skills/code-review/SKILL.md</code> 创建审查 Skill（参考第三篇 3.1 节）。</p>
+<p><strong>第二步：创建自动化任务</strong></p>
+<p>直接说人话：</p>
+<p>&quot;每个工作日 10:00 执行代码审查： 1. 检查当前工作目录下的 Git 仓库，找出来 self 到昨天为止所有未 review 的 PR/commit 2. 对每个未 review 的变更执行 code-review Skill 3. 将评审报告汇总到一份文件中 4. 如果发现严重问题（评分 C 或 D），在内容开头加上 ⚠️ 警告标记</p>
+<p>工作目录：<code>/Users/xxx/projects/main-repo</code> 文件名格式：code-review-YYYY-MM-DD.md&quot;</p>
+<p>AI 会自动创建自动化任务，RRULE 为 <code>FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=10</code>。</p>
+<p><strong>第三步：验证</strong></p>
+<p>设好后下一个工作日 10:00 检查是否执行，查看生成的审查报告。</p>
+<hr>
+<h3 id="关键要点">关键要点</h3>
+<p>1. <strong>先手动跑通</strong>：第一次先在对话里手动执行一遍代码审查，确认 Skill 工作正常 2. <strong>Git 仓库需要本地克隆</strong>：自动化任务在本地执行，需要确保仓库已克隆到本地 3. <strong>评分标准需要在 Skill 中定义清楚</strong>：A/B/C/D 的评判标准</p>
+<hr>
+<h2 id="实战案例五竞品监控与资讯推送">实战案例五：竞品监控与资讯推送</h2>
+<h3 id="场景描述">场景描述</h3>
+<p>你关注某家竞品的产品更新和定价变化，以前手动刷一遍官网，不仅麻烦而且还经常漏。现在设置自动监控。</p>
+<hr>
+<h3 id="执行步骤">执行步骤</h3>
+<p><strong>第一步：手动跑通</strong></p>
+<p>新建任务，Plan 模式，输入：</p>
+<p>&quot;我要做竞品监控，请完成以下步骤： 1. 访问这个网址：[竞品网址] 2. 获取响应结果中的产品数据和价格数据 3. 解析数据，并将获取的信息写入文本 4. 与上次记录对比，标记变化</p>
+<p>登录会话需要保留，不要每次都让用户登录， 留足扫码登录的时间。&quot;</p>
+<p>Plan 模式会先生成执行计划让你确认。第一次执行时盯着看一遍，看 Agent 操作是否跟你预期一致。</p>
+<p><strong>第二步：转定时任务</strong></p>
+<p>手动跑通且结果满意后，将整个流程封装成一个 Skill，然后每天定时执行该 Skill，配上微信推送，手机叮的一声就能收到。</p>
+<p><strong>第三步：验证</strong></p>
+<p>设好后第二天检查是否准时执行。执行了但结果不对，去历史任务里看执行日志调 Prompt。</p>
+<hr>
+<h3 id="效果">效果</h3>
+<p>以前每周花半小时的事，现在<strong>零成本</strong>。</p>
+<hr>
+<hr>
+<h1 id="附录">附录</h1>
+<h2 id="附录ASkill开发指南">附录 A：Skill 开发指南</h2>
+<h3 id="什么时候应该开发Skill">什么时候应该开发 Skill</h3>
+<p>如果你发现某个任务：</p>
+<ul><li>需要多步骤完成</li></ul>
+<ul><li>有固定的执行流程</li></ul>
+<ul><li>值得复用（以后还会做）</li></ul>
+<ul><li>涉及特定工具或配置</li></ul>
+<p>那么它就值得变成一个 Skill。</p>
+<hr>
+<h3 id="Skill的三种创建方式">Skill 的三种创建方式</h3>
+<h4 id="方式一图形化界面推荐新手">方式一：图形化界面（推荐新手）</h4>
+<p>1. 打开 WorkBuddy，点击<strong>头像 → 设置 → Skills 管理</strong> 2. 点击「<strong>+ 新建技能</strong>」 3. 填写：</p>
+<ul><li>技能名称（如&quot;自动重命名下载文件&quot;）</li></ul>
+<ul><li>触发关键词（如&quot;整理下载&quot;）</li></ul>
+<ul><li>执行动作类型</li></ul>
+<p>4. 保存</p>
+<p>适用于：文件归档、文本改写、Excel 字段提取等高频标准化场景。</p>
+<h4 id="方式二导入YAML模板适合复杂逻辑">方式二：导入 YAML 模板（适合复杂逻辑）</h4>
+<pre><code class="language-yaml">name: &quot;企业微信工单查询&quot;
+version: &quot;1.0.0&quot;
+description: &quot;查询企业微信工单状态&quot;
+author: &quot;your-company&quot;
+triggers:
+  - keywords: [&quot;查工单&quot;, &quot;工单状态&quot;, &quot;ticket&quot;]
+    description: &quot;工单查询触发词&quot;
+actions:
+  - name: &quot;查询工单详情&quot;
+    type: &quot;http_request&quot;
+    config:
+      method: &quot;GET&quot;
+      url: &quot;https://qyapi.weixin.qq.com/cgi-bin/ticket/get&quot;
+      headers:
+        Content-Type: &quot;application/json&quot;
+      parameters:
+        - name: &quot;ticket_id&quot;
+          type: &quot;string&quot;
+          required: true
+          description: &quot;工单ID&quot;
+      output:
+        format: &quot;card&quot;
+        template: &quot;工单 {{ticket_id}} 状态：{{status}}&quot;</code></pre>
+<p>导入步骤： 1. 在 Skills 管理界面点击「<strong>导入</strong>」 2. 选择 YAML 文件或粘贴配置内容 3. 系统自动解析并生成技能预览 4. 确认无误后点击「<strong>安装</strong>」</p>
+<h4 id="方式三指令反向生成最智能">方式三：指令反向生成（最智能）</h4>
+<p>重复 3 次相似操作后，AI 会自动提示：</p>
+<p>&quot;检测到你重复执行了类似操作，要不要保存为技能？&quot;</p>
+<p>点击确认，AI 自动生成 SKILL.md，无需手动编写。</p>
+<hr>
+<h3 id="SKILLmd的基本结构">SKILL.md 的基本结构</h3>
+<pre><code class="language-markdown">---
+name: skill-name
+description: 一句话描述这个 Skill 做什么
+trigger: 触发词1, 触发词2
+---
+
+# Skill 名称
+
+## 适用场景
+什么时候应该用这个 Skill。
+
+## 执行步骤
+1. 第一步做什么
+2. 第二步做什么
+3. ...
+
+## 注意事项
+- 需要提前配置什么
+- 有哪些风险
+- 结果如何验证
+
+## 示例
+具体使用示例。</code></pre>
+<hr>
+<h3 id="Skill的触发词设计">Skill 的触发词设计</h3>
+<div class="table-wrap"><table>
+<tr><th>Skill</th><th>触发词</th></tr>
+<tr><td><code>khazix-writer</code></td><td>写文章、写稿子、帮我写、续写、公众号文章</td></tr>
+<tr><td><code>pdf</code></td><td>处理PDF、提取PDF、合并PDF、PDF转文字</td></tr>
+<tr><td><code>baoyu-post-to-wechat</code></td><td>发布到公众号、发公众号、推送到草稿箱</td></tr>
+<tr><td><code>xlsx</code></td><td>处理Excel、Excel分析、生成图表</td></tr>
+</table></div>
+<hr>
+<h3 id="Skill的分享与安装">Skill 的分享与安装</h3>
+<p>写好 Skill 后，可以分享给其他人：</p>
+<p><strong>方式一：GitHub 仓库</strong> 1. 将 Skill 文件夹推送到 GitHub 2. 分享仓库地址 3. 其他人通过 WorkBuddy 对话安装：    &gt; &quot;从这个仓库安装 skill：https://github.com/xxx/your-skill&quot;</p>
+<p><strong>方式二：打包为 ZIP</strong> 1. 将 Skill 文件夹压缩为 ZIP 2. 分享 ZIP 文件 3. 其他人通过 Skills 管理页面上传安装</p>
+<hr>
+<h2 id="附录BMCP配置参考">附录 B：MCP 配置参考</h2>
+<h3 id="MCP配置文件格式">MCP 配置文件格式</h3>
+<p>MCP 连接器配置存储在：<code>~/.workbuddy/mcp.json</code></p>
+<p><strong>基本格式</strong>：</p>
+<pre><code class="language-json">{
+  &quot;mcpServers&quot;: {
+    &quot;服务器名称&quot;: {
+      &quot;command&quot;: &quot;启动命令&quot;,
+      &quot;args&quot;: [&quot;参数1&quot;, &quot;参数2&quot;],
+      &quot;env&quot;: {
+        &quot;环境变量名&quot;: &quot;值&quot;
+      }
+    }
+  }
+}</code></pre>
+<hr>
+<h3 id="常用MCP服务器配置示例">常用 MCP 服务器配置示例</h3>
+<h4 id="GitHubMCP">GitHub MCP</h4>
+<pre><code class="language-json">{
+  &quot;mcpServers&quot;: {
+    &quot;github&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [&quot;-y&quot;, &quot;@modelcontextprotocol/server-github&quot;],
+      &quot;env&quot;: {
+        &quot;GITHUB_PERSONAL_ACCESS_TOKEN&quot;: &quot;ghp_xxxxxxxxxxxx&quot;
+      }
+    }
+  }
+}</code></pre>
+<p><strong>获取 Personal Access Token</strong>： 1. 登录 GitHub → Settings → Developer settings → Personal access tokens 2. 生成新 Token，勾选 <code>repo</code>、<code>read:org</code> 权限 3. 将 Token 填入 <code>GITHUB_PERSONAL_ACCESS_TOKEN</code></p>
+<h4 id="企业微信机器人MCP">企业微信机器人 MCP</h4>
+<pre><code class="language-json">{
+  &quot;mcpServers&quot;: {
+    &quot;wecom&quot;: {
+      &quot;command&quot;: &quot;uvx&quot;,
+      &quot;args&quot;: [&quot;wecom-bot-mcp-server&quot;],
+      &quot;env&quot;: {
+        &quot;WECOM_WEBHOOK_URL&quot;: &quot;https://qyapi.weixin.qq.com/...&quot;
+      }
+    }
+  }
+}</code></pre>
+<h4 id="飞书MCP">飞书 MCP</h4>
+<pre><code class="language-json">{
+  &quot;mcpServers&quot;: {
+    &quot;feishu&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [&quot;-y&quot;, &quot;@modelcontextprotocol/server-feishu&quot;],
+      &quot;env&quot;: {
+        &quot;FEISHU_APP_ID&quot;: &quot;cli_xxxxxxxx&quot;,
+        &quot;FEISHU_APP_SECRET&quot;: &quot;xxxxxxxxxxxx&quot;
+      }
+    }
+  }
+}</code></pre>
+<hr>
+<h3 id="MCP配置排查">MCP 配置排查</h3>
+<div class="table-wrap"><table>
+<tr><th>问题</th><th>排查步骤</th></tr>
+<tr><td>连接器不显示</td><td>检查 <code>mcp.json</code> 格式是否正确（JSON 语法）</td></tr>
+<tr><td>连接器显示但未连接</td><td>检查 <code>command</code> 和 <code>args</code> 是否正确；手动运行命令测试</td></tr>
+<tr><td>连接后工具调用失败</td><td>检查 <code>env</code> 中的凭证是否正确；查看 WorkBuddy 日志</td></tr>
+<tr><td>修改配置后不生效</td><td>重启 WorkBuddy；或在对话中让 WorkBuddy 重新加载连接器</td></tr>
+</table></div>
+<hr>
+<h2 id="附录C模型选择对照表">附录 C：模型选择对照表</h2>
+<h3 id="全模型对比">全模型对比</h3>
+<div class="table-wrap"><table>
+<tr><th>模型</th><th>优势场景</th><th>响应速度</th><th>中文能力</th><th>积分消耗</th><th>推荐指数</th></tr>
+<tr><td><strong>混元</strong></td><td>日常办公、快速任务</td><td>★★★★★</td><td>★★★★★</td><td>低</td><td>★★★★★</td></tr>
+<tr><td><strong>DeepSeek</strong></td><td>复杂推理、逻辑分析</td><td>★★★☆☆</td><td>★★★★☆</td><td>中</td><td>★★★★☆</td></tr>
+<tr><td><strong>GLM</strong></td><td>代码任务、技术文档</td><td>★★★☆☆</td><td>★★★★☆</td><td>中</td><td>★★★★☆</td></tr>
+<tr><td><strong>Kimi</strong></td><td>创意写作、长文本</td><td>★★★☆☆</td><td>★★★★★</td><td>中</td><td>★★★★☆</td></tr>
+<tr><td><strong>MiniMax</strong></td><td>多模态、图像理解</td><td>★★★☆☆</td><td>★★★☆☆</td><td>低</td><td>★★★☆☆</td></tr>
+</table></div>
+<hr>
+<h3 id="场景模型推荐矩阵">场景 × 模型推荐矩阵</h3>
+<div class="table-wrap"><table>
+<tr><th>使用场景</th><th>推荐模型</th><th>理由</th><th>频率建议</th></tr>
+<tr><td>日常办公文档</td><td>混元</td><td>响应快、中文优化好</td><td>DAILY</td></tr>
+<tr><td>复杂推理分析</td><td>DeepSeek</td><td>推理能力强</td><td>WEEKLY</td></tr>
+<tr><td>代码生成与审查</td><td>GLM / Kimi</td><td>代码理解能力突出</td><td>WEEKLY</td></tr>
+<tr><td>公众号文章写作</td><td>Kimi</td><td>文本生成质量高</td><td>按需</td></tr>
+<tr><td>自动化定时任务（轻量）</td><td>混元 / MiniMax</td><td>省积分</td><td>DAILY</td></tr>
+<tr><td>技术调研 / 深度报告</td><td>reasoning</td><td>深度推理</td><td>WEEKLY</td></tr>
+</table></div>
+<hr>
+<h2 id="附录D指令速查表">附录 D：指令速查表</h2>
+<h3 id="常用指令格式">常用指令格式</h3>
+<div class="table-wrap"><table>
+<tr><th>场景</th><th>指令格式</th></tr>
+<tr><td>召唤专家</td><td>&quot;召唤 [专家名] 专家&quot;</td></tr>
+<tr><td>触发 Skill</td><td><code>/skill-name [参数]</code></td></tr>
+<tr><td>创建自动化</td><td>&quot;每天 [时间] 帮我 [做什么]&quot;，或直接说&quot;帮我创建一个自动化...&quot;</td></tr>
+<tr><td>管理记忆</td><td>&quot;请记住：[规则内容]&quot;，或 &quot;查看 / 清理记忆&quot;</td></tr>
+<tr><td>切换模式</td><td>点击输入区上方的模式按钮（Ask / Plan / Craft）</td></tr>
+<tr><td>查看自动化列表</td><td>左侧菜单 → Automations → List</td></tr>
+<tr><td>远程操控</td><td>在绑定的 IM 工具中向 WorkBuddy 机器人发消息</td></tr>
+</table></div>
+<hr>
+<h3 id="Prompt编写四要素牢记">Prompt 编写四要素（牢记！）</h3>
+<p>1. <strong>输入来源</strong>：从哪读数据（文件路径 / 飞书群 / 网址） 2. <strong>输出格式</strong>：Markdown？表格？固定模板？ 3. <strong>具体字段</strong>：要提取哪些信息、按什么顺序排列 4. <strong>保存位置</strong>：输出到哪（桌面 / 腾讯文档 / 指定路径）</p>
+<hr>
+<h2 id="附录E常见问题与避坑指南">附录 E：常见问题与避坑指南</h2>
+<h3 id="安装与启动">安装与启动</h3>
+<div class="table-wrap"><table>
+<tr><th>问题</th><th>解决方法</th></tr>
+<tr><td>安装后无法启动</td><td>检查系统版本是否满足要求；Windows 需右键以管理员身份运行安装包</td></tr>
+<tr><td>macOS 提示&quot;无法检查恶意软件&quot;</td><td>系统设置 → 隐私与安全 → 安全性栏点击「仍要打开」</td></tr>
+<tr><td>登录后没反应</td><td>检查网络连接；尝试切换登录方式（微信 / 企业微信 / QQ）</td></tr>
+</table></div>
+<hr>
+<h3 id="权限与安全">权限与安全</h3>
+<div class="table-wrap"><table>
+<tr><th>问题</th><th>解决方法</th></tr>
+<tr><td>不知道 AI 能碰哪些文件</td><td>初始化时仅勾选工作相关目录；在设置中查看已授权目录列表</td></tr>
+<tr><td>Craft 模式下误删文件</td><td>开启高危操作二次确认；重要文件提前手动备份</td></tr>
+<tr><td>远程操控安全性</td><td>仅允许个人微信发送指令；定期检查执行记录</td></tr>
+</table></div>
+<hr>
+<h3 id="自动化">自动化</h3>
+<div class="table-wrap"><table>
+<tr><th>问题</th><th>原因</th><th>解决方法</th></tr>
+<tr><td>定时任务没有触发</td><td>客户端退了 / 电脑休眠了</td><td>保持 WorkBuddy 运行，配置锁屏远程</td></tr>
+<tr><td>Prompt 写得太模糊，AI 跑偏</td><td>没指定输入来源和输出格式</td><td>Prompt 里必须包含四要素</td></tr>
+<tr><td>一次性任务永不触发</td><td>漏填 <code>scheduledAt</code> 字段</td><td>once 类型 → 必填 <code>scheduledAt</code></td></tr>
+<tr><td>高频任务消耗大量积分</td><td><code>FREQ=HOURLY</code> 一天跑 24 次</td><td>日常任务用 <code>FREQ=DAILY</code>，最多一天一次</td></tr>
+<tr><td>文件找不到</td><td>CWD 设成了 <code>/tmp</code></td><td>CWD 设专门的持久工作目录</td></tr>
+</table></div>
+<hr>
+<h3 id="记忆与上下文">记忆与上下文</h3>
+<div class="table-wrap"><table>
+<tr><th>问题</th><th>解决方法</th></tr>
+<tr><td>AI 不记得上次聊了什么</td><td>未开启&quot;生成对话记忆&quot;；或记忆文件被清空</td><td>在设置中开启记忆功能</td></tr>
+<tr><td>记忆太多，AI 回答变慢</td><td>记忆条目超过 20 条，消耗大量 Token</td><td>每周清理一次 <code>MEMORY.md</code>，删掉过时信息</td></tr>
+<tr><td>A 项目的偏好被带到 B 项目</td><td>所有项目共享同一套记忆，无项目级隔离</td><td>手动在 Prompt 中指定项目上下文</td></tr>
+</table></div>
+<hr>
+<h3 id="技能与专家">技能与专家</h3>
+<div class="table-wrap"><table>
+<tr><th>问题</th><th>解决方法</th></tr>
+<tr><td>Skill 触发不了</td><td>触发词不匹配；或 Skill 未启用</td><td>在 Skills 管理页面确认 Skill 已启用</td></tr>
+<tr><td>专家输出不专业</td><td>只是说&quot;你是 XX 专家&quot;，没有真正加载专家模块</td><td>通过专家中心正式&quot;召唤&quot;专家</td></tr>
+<tr><td>安装的 Skill 太多，AI 变笨</td><td>每个 Skill 占上下文，过多会分散注意力</td><td>仅保留最常用的 10-20 个 Skill</td></tr>
+</table></div>
+<hr>
+<h3 id="模型与积分">模型与积分</h3>
+<div class="table-wrap"><table>
+<tr><th>问题</th><th>解决方法</th></tr>
+<tr><td>积分消耗太快</td><td>重度任务频率太高；或用了高消耗模型</td><td>轻量任务用混元；重度任务降低到 WEEKLY</td></tr>
+<tr><td>模型响应慢</td><td>选择了推理型模型处理简单任务</td><td>日常任务换回混元或 GLM</td></tr>
+<tr><td>想用自定义模型</td><td>WorkBuddy 支持 OpenAI 兼容协议 API</td><td>在设置 → 模型选项中配置自定义 API</td></tr>
+</table></div>
+<hr>
+<h2 id="附录F版本记录">附录 F：版本记录</h2>
+<div class="table-wrap"><table>
+<tr><th>版本</th><th>日期</th><th>说明</th></tr>
+<tr><td>v0.1.0</td><td>2026-07-04</td><td>初始版本（基于个人使用场景）</td></tr>
+<tr><td>v0.2.0</td><td>2026-07-04</td><td>全面重写：覆盖界面布局、助理、项目、专家、自动化、技能、Craft、模型选择、连接器、默认权限等核心功能；替换为专业场景案例</td></tr>
+</table></div>
+<hr>
+<p><em>本橙皮书为非官方指南，持续更新中。</em> <em>如有问题或建议，欢迎通过联系方式页面反馈。</em></p>
+
+</body>
+</html>

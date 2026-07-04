@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000">
+  <rect width="750" height="1000" fill="#fff"/>
+
+  <!-- 顶部色块 -->
+  <rect x="0" y="0" width="750" height="180" fill="#e65100"/>
+  <text x="60" y="100" font-family="PingFang SC, sans-serif" font-size="56" font-weight="900" fill="#fff">橙皮书里有什么？</text>
+  <text x="60" y="145" font-family="PingFang SC, sans-serif" font-size="22" fill="rgba(255,255,255,0.85)">5 篇 + 附录，从入门到实战</text>
+
+  <!-- 5 篇内容 -->
+  <g font-family="PingFang SC, sans-serif">
+    <!-- 第一篇 -->
+    <g transform="translate(60, 220)">
+      <rect width="630" height="110" rx="12" fill="#fff3e0"/>
+      <rect width="8" height="110" rx="4" fill="#e65100"/>
+      <text x="30" y="45" font-size="20" font-weight="800" fill="#e65100">第一篇 · 先搞懂 WorkBuddy 是什么</text>
+      <text x="30" y="80" font-size="17" fill="#5d4037">产品定位 / 3 大模式 / vs ChatGPT·Cursor</text>
+      <text x="30" y="103" font-size="17" fill="#5d4037">什么时候该用 / 什么时候不该用</text>
+    </g>
+
+    <!-- 第二篇 -->
+    <g transform="translate(60, 345)">
+      <rect width="630" height="110" rx="12" fill="#fff3e0"/>
+      <rect width="8" height="110" rx="4" fill="#ef6c00"/>
+      <text x="30" y="45" font-size="20" font-weight="800" fill="#ef6c00">第二篇 · 安装、配置与界面认识</text>
+      <text x="30" y="80" font-size="17" fill="#5d4037">Win/Mac 安装 / 三栏界面全解析</text>
+      <text x="30" y="103" font-size="17" fill="#5d4037">权限模式 / 模型选择 / 工作空间</text>
+    </g>
+
+    <!-- 第三篇 -->
+    <g transform="translate(60, 470)">
+      <rect width="630" height="110" rx="12" fill="#fff3e0"/>
+      <rect width="8" height="110" rx="4" fill="#f57c00"/>
+      <text x="30" y="45" font-size="20" font-weight="800" fill="#f57c00">第三篇 · 核心功能详解</text>
+      <text x="30" y="80" font-size="17" fill="#5d4037">Skill / 专家 / 记忆 / 自动化</text>
+      <text x="30" y="103" font-size="17" fill="#5d4037">连接器 / 助理 / 项目管理 / 文件管理</text>
+    </g>
+
+    <!-- 第四篇 -->
+    <g transform="translate(60, 595)">
+      <rect width="630" height="110" rx="12" fill="#fff3e0"/>
+      <rect width="8" height="110" rx="4" fill="#fb8c00"/>
+      <text x="30" y="45" font-size="20" font-weight="800" fill="#fb8c00">第四篇 · 标准工作流</text>
+      <text x="30" y="80" font-size="17" fill="#5d4037">7 步从需求到交付 / Prompt 四要素</text>
+      <text x="30" y="103" font-size="17" fill="#5d4037">6 个可直接复制的任务模板</text>
+    </g>
+
+    <!-- 第五篇 -->
+    <g transform="translate(60, 720)">
+      <rect width="630" height="110" rx="12" fill="#fff3e0"/>
+      <rect width="8" height="110" rx="4" fill="#ff9800"/>
+      <text x="30" y="45" font-size="20" font-weight="800" fill="#ff9800">第五篇 · 实战案例库</text>
+      <text x="30" y="80" font-size="17" fill="#5d4037">日报自动化 / 数据分析 / 内容创作</text>
+      <text x="30" y="103" font-size="17" fill="#5d4037">代码审查 / 竞品监控</text>
+    </g>
+  </g>
+
+  <!-- 附录标签 -->
+  <g transform="translate(60, 860)">
+    <rect width="180" height="44" rx="22" fill="#e65100"/>
+    <text x="90" y="29" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">附录 A · Skill 开发</text>
+  </g>
+  <g transform="translate(255, 860)">
+    <rect width="180" height="44" rx="22" fill="#e65100"/>
+    <text x="90" y="29" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">附录 B · MCP 配置</text>
+  </g>
+  <g transform="translate(450, 860)">
+    <rect width="240" height="44" rx="22" fill="#e65100"/>
+    <text x="120" y="29" font-family="PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">附录 C-F · 模型·指令·避坑</text>
+  </g>
+
+  <text x="375" y="955" font-family="PingFang SC, sans-serif" font-size="18" fill="#999" text-anchor="middle">完整目录见橙皮书开头</text>
+</svg>

@@ -1,0 +1,49 @@
+# 临时文件
+*.tmp
+*.bak
+*.log
+.DS_Store
+
+# 工作记忆（私密，不上传）
+.workbuddy/
+
+# Python 缓存
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node 依赖
+node_modules/
+package.json
+package-lock.json
+
+# 大文件 / 视频素材
+*.mp4
+*.mov
+*.pptx
+
+# 模型转换脚本临时文件
+md2html.py.bak
+
+# Claude Code 临时
+.claude/
+
+# 非橙皮书项目文件（个人其他内容）
+北大冯博士AI启蒙训练营授课方案.md
+武小森AI启蒙训练营授课方案.md
+武小森AI启蒙训练营授课课件.pptx
+普通人吃到的第二波AI红利竟然是体脂称.md
+generate_ppt.js
+generated-images/
+梅西牛逼/
+脱口秀行业ppt/
+tool_screenshots/
+和*.html
+和*.md
+imgs/01-scene-*.png
+imgs/02-scene-*.png
+imgs/03-scene-*.png
+imgs/outline.md
+imgs/prompts/
+

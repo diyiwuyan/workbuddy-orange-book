@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000">
+  <rect width="750" height="1000" fill="#fff8e1"/>
+
+  <!-- 顶部色块 -->
+  <rect x="0" y="0" width="750" height="180" fill="#e65100"/>
+  <text x="60" y="100" font-family="PingFang SC, sans-serif" font-size="56" font-weight="900" fill="#fff">WorkBuddy 是什么？</text>
+  <text x="60" y="145" font-family="PingFang SC, sans-serif" font-size="22" fill="rgba(255,255,255,0.85)">一句话讲清楚</text>
+
+  <!-- 核心定义卡片 -->
+  <rect x="60" y="220" width="630" height="180" rx="16" fill="#fff" stroke="#ff9800" stroke-width="2"/>
+  <text x="375" y="290" font-family="PingFang SC, sans-serif" font-size="34" font-weight="800" fill="#e65100" text-anchor="middle">全场景 AI Agent</text>
+  <text x="375" y="340" font-family="PingFang SC, sans-serif" font-size="34" font-weight="800" fill="#e65100" text-anchor="middle">桌面工作台</text>
+  <text x="375" y="380" font-family="PingFang SC, sans-serif" font-size="18" fill="#8d6e63" text-anchor="middle">腾讯出品 · 替你干活的那种</text>
+
+  <!-- 三个角色变化 -->
+  <text x="60" y="460" font-family="PingFang SC, sans-serif" font-size="24" font-weight="700" fill="#bf360c">AI 助手的角色变化</text>
+
+  <g transform="translate(60, 490)">
+    <rect width="200" height="120" rx="12" fill="#fff3e0"/>
+    <text x="100" y="40" font-family="PingFang SC, sans-serif" font-size="16" fill="#999" text-anchor="middle">以前</text>
+    <text x="100" y="75" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#5d4037" text-anchor="middle">对话框里</text>
+    <text x="100" y="105" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#5d4037" text-anchor="middle">回答问题</text>
+  </g>
+
+  <g transform="translate(275, 490)">
+    <rect width="200" height="120" rx="12" fill="#ffe0b2"/>
+    <text x="100" y="40" font-family="PingFang SC, sans-serif" font-size="16" fill="#999" text-anchor="middle">后来</text>
+    <text x="100" y="75" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#5d4037" text-anchor="middle">编辑器里</text>
+    <text x="100" y="105" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#5d4037" text-anchor="middle">一起改代码</text>
+  </g>
+
+  <g transform="translate(490, 490)">
+    <rect width="200" height="120" rx="12" fill="#e65100"/>
+    <text x="100" y="40" font-family="PingFang SC, sans-serif" font-size="16" fill="rgba(255,255,255,0.7)" text-anchor="middle">现在 WorkBuddy</text>
+    <text x="100" y="75" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">交代任务</text>
+    <text x="100" y="105" font-family="PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">直接交付</text>
+  </g>
+
+  <!-- 它能干什么 -->
+  <text x="60" y="680" font-family="PingFang SC, sans-serif" font-size="24" font-weight="700" fill="#bf360c">它能干什么</text>
+
+  <g font-family="PingFang SC, sans-serif" font-size="20" fill="#5d4037">
+    <text x="60" y="730">✅ 读取本地文件，理解上下文</text>
+    <text x="60" y="770">✅ 制定执行计划，自主拆解任务</text>
+    <text x="60" y="810">✅ 调用 Skill 完成专项任务</text>
+    <text x="60" y="850">✅ 连接外部工具（MCP）扩展能力</text>
+    <text x="60" y="890">✅ 记住你的偏好，越用越懂你</text>
+    <text x="60" y="930">✅ 定时自动化，24h 无人值守</text>
+  </g>
+</svg>

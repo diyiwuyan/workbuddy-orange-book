@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff3e0"/>
+      <stop offset="100%" stop-color="#ffe0b2"/>
+    </linearGradient>
+    <linearGradient id="orange1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff9800"/>
+      <stop offset="100%" stop-color="#e65100"/>
+    </linearGradient>
+  </defs>
+  <rect width="750" height="1000" fill="url(#bg1)"/>
+
+  <!-- 顶部标签 -->
+  <rect x="60" y="80" width="180" height="44" rx="22" fill="#e65100"/>
+  <text x="150" y="109" font-family="PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">非官方指南</text>
+
+  <!-- 主标题 -->
+  <text x="375" y="320" font-family="PingFang SC, sans-serif" font-size="120" font-weight="900" fill="#e65100" text-anchor="middle" letter-spacing="-4">WorkBuddy</text>
+
+  <!-- 装饰线 -->
+  <rect x="335" y="360" width="80" height="6" rx="3" fill="url(#orange1)"/>
+
+  <!-- 副标题 -->
+  <text x="375" y="430" font-family="PingFang SC, sans-serif" font-size="56" font-weight="900" fill="#bf360c" text-anchor="middle" letter-spacing="20">橙皮书</text>
+
+  <!-- 描述 -->
+  <text x="375" y="510" font-family="PingFang SC, sans-serif" font-size="28" font-weight="600" fill="#5d4037" text-anchor="middle">从安装到自动化全链路系统指南</text>
+  <text x="375" y="555" font-family="PingFang SC, sans-serif" font-size="22" fill="#8d6e63" text-anchor="middle">写给创作者、开发者与 AI 工具重度用户</text>
+
+  <!-- 5 篇内容标记 -->
+  <g transform="translate(375, 680)">
+    <g transform="translate(-260, 0)">
+      <circle r="32" fill="#e65100"/>
+      <text y="11" font-family="PingFang SC, sans-serif" font-size="28" font-weight="900" fill="#fff" text-anchor="middle">01</text>
+      <text y="65" font-family="PingFang SC, sans-serif" font-size="16" fill="#5d4037" text-anchor="middle">认识</text>
+    </g>
+    <g transform="translate(-130, 0)">
+      <circle r="32" fill="#ef6c00"/>
+      <text y="11" font-family="PingFang SC, sans-serif" font-size="28" font-weight="900" fill="#fff" text-anchor="middle">02</text>
+      <text y="65" font-family="PingFang SC, sans-serif" font-size="16" fill="#5d4037" text-anchor="middle">配置</text>
+    </g>
+    <g transform="translate(0, 0)">
+      <circle r="32" fill="#f57c00"/>
+      <text y="11" font-family="PingFang SC, sans-serif" font-size="28" font-weight="900" fill="#fff" text-anchor="middle">03</text>
+      <text y="65" font-family="PingFang SC, sans-serif" font-size="16" fill="#5d4037" text-anchor="middle">核心功能</text>
+    </g>
+    <g transform="translate(130, 0)">
+      <circle r="32" fill="#fb8c00"/>
+      <text y="11" font-family="PingFang SC, sans-serif" font-size="28" font-weight="900" fill="#fff" text-anchor="middle">04</text>
+      <text y="65" font-family="PingFang SC, sans-serif" font-size="16" fill="#5d4037" text-anchor="middle">工作流</text>
+    </g>
+    <g transform="translate(260, 0)">
+      <circle r="32" fill="#ff9800"/>
+      <text y="11" font-family="PingFang SC, sans-serif" font-size="28" font-weight="900" fill="#fff" text-anchor="middle">05</text>
+      <text y="65" font-family="PingFang SC, sans-serif" font-size="16" fill="#5d4037" text-anchor="middle">实战案例</text>
+    </g>
+  </g>
+
+  <!-- 底部信息 -->
+  <line x1="200" y1="850" x2="550" y2="850" stroke="#e65100" stroke-width="1" opacity="0.3"/>
+  <text x="375" y="895" font-family="PingFang SC, sans-serif" font-size="22" font-weight="600" fill="#e65100" text-anchor="middle">编著 · 武小森</text>
+  <text x="375" y="930" font-family="PingFang SC, sans-serif" font-size="16" fill="#999" text-anchor="middle">v0.2.0 · 2026.07 · 持续更新版</text>
+</svg>
