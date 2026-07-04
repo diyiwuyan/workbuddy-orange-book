@@ -57,6 +57,16 @@
   </tr>
 </table>
 
+<h3>GitHub 仓库</h3>
+
+<p>本橙皮书开源在 GitHub，持续更新中，欢迎 Star ⭐ 关注最新版本：</p>
+
+<p style="text-align:center; margin: 20px 0;">
+  <a href="https://github.com/diyiwuyan/workbuddy-orange-book" style="display:inline-block; padding: 12px 32px; background: #e65100; color: #fff; text-decoration: none; border-radius: 24px; font-weight: 700; font-size: 18px;">github.com/diyiwuyan/workbuddy-orange-book</a>
+</p>
+
+<p style="text-align:center; font-size: 14px; color: #888;">点击上方链接或扫码访问，获取最新 Markdown / HTML / PDF 版本</p>
+
 </div>
 
 ---

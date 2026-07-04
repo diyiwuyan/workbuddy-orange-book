@@ -48,6 +48,7 @@
 ## 联系方式
 
 - 编著：武小森
+- GitHub 仓库：https://github.com/diyiwuyan/workbuddy-orange-book
 - 知识星球 / 公众号 / 视频号 / 个人微信：见橙皮书第 2 页
 
 ## 版本
