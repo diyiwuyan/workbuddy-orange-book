@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WorkBuddy 橙皮书 · 全场景 AI Agent 桌面工作台系统指南</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: #fff3e0;
+    color: #2c2c2c;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+
+  .container {
+    max-width: 720px;
+    width: 100%;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 8px 40px rgba(191, 54, 12, 0.12);
+    overflow: hidden;
+  }
+
+  /* ===== Hero ===== */
+  .hero {
+    background: linear-gradient(135deg, #bf360c 0%, #ff7043 100%);
+    padding: 60px 40px 50px;
+    text-align: center;
+    color: #fff;
+  }
+  .hero-sub {
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.85;
+    margin-bottom: 16px;
+  }
+  .hero-title {
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+  }
+  .hero-book {
+    font-size: 28px;
+    font-weight: 700;
+    opacity: 0.95;
+    margin-bottom: 20px;
+  }
+  .hero-desc {
+    font-size: 16px;
+    line-height: 1.7;
+    opacity: 0.9;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  .hero-version {
+    margin-top: 24px;
+    display: inline-block;
+    padding: 4px 16px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  /* ===== Sections ===== */
+  .section {
+    padding: 36px 40px;
+  }
+  .section + .section {
+    border-top: 1px solid #fbe9e7;
+  }
+  .section-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #bf360c;
+    margin-bottom: 20px;
+    border-left: 4px solid #ff7043;
+    padding-left: 12px;
+  }
+
+  /* ===== TOC ===== */
+  .toc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 12px;
+  }
+  .toc-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 14px;
+    background: #fbe9e7;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .toc-num {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    background: #ff7043;
+    color: #fff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  /* ===== Buttons ===== */
+  .btn-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 8px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  }
+  .btn-primary {
+    background: #bf360c;
+    color: #fff;
+  }
+  .btn-secondary {
+    background: #fbe9e7;
+    color: #bf360c;
+    border: 2px solid #ff7043;
+  }
+  .btn-meta {
+    font-size: 12px;
+    font-weight: 400;
+    opacity: 0.7;
+    margin-left: 4px;
+  }
+
+  /* ===== Info ===== */
+  .info-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 12px;
+  }
+  .info-tag {
+    padding: 6px 14px;
+    background: #fbe9e7;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #5d4037;
+  }
+  .info-tag strong { color: #bf360c; }
+
+  .pitfall-note {
+    background: #fbe9e7;
+    border-left: 4px solid #ff7043;
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #5d4037;
+    margin-top: 12px;
+  }
+
+  /* ===== Footer ===== */
+  .footer {
+    background: #fafafa;
+    padding: 28px 40px;
+    text-align: center;
+    font-size: 13px;
+    color: #888;
+    line-height: 1.8;
+  }
+  .footer a {
+    color: #bf360c;
+    text-decoration: none;
+  }
+  .footer-author {
+    font-weight: 700;
+    color: #5d4037;
+    margin-bottom: 4px;
+  }
+
+  @media (max-width: 600px) {
+    .hero { padding: 40px 24px; }
+    .hero-title { font-size: 36px; }
+    .section { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-sub">WORKBUDDY · ORANGE BOOK · NON-OFFICIAL GUIDE</div>
+    <div class="hero-title">WorkBuddy</div>
+    <div class="hero-book">橙皮书</div>
+    <div class="hero-desc">全场景 AI Agent 桌面工作台<br/>从安装配置到自动化实战的全链路系统指南</div>
+    <div class="hero-version">v0.2.2 · 2026 · 07 · 59 Pages</div>
+  </div>
+
+  <!-- 阅读入口 -->
+  <div class="section">
+    <div class="section-title">📖 阅读入口</div>
+    <div class="btn-group">
+      <a href="WorkBuddy橙皮书.html" class="btn btn-primary">
+        📕 在线阅读
+        <span class="btn-meta">HTML 全文</span>
+      </a>
+      <a href="WorkBuddy橙皮书.pdf" class="btn btn-secondary" download>
+        ⬇ 下载 PDF
+        <span class="btn-meta">59 页 · 8MB</span>
+      </a>
+      <a href="https://github.com/diyiwuyan/workbuddy-orange-book" class="btn btn-secondary" target="_blank">
+        ⭐ GitHub 仓库
+        <span class="btn-meta">源码 · Star</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- 目录 -->
+  <div class="section">
+    <div class="section-title">目录</div>
+    <div class="toc-grid">
+      <div class="toc-item"><span class="toc-num">0</span><span>使用说明 · 阅读路线 · 重要声明</span></div>
+      <div class="toc-item"><span class="toc-num">1</span><span>先搞懂 WorkBuddy 是什么：产品定位、与同类工具区别、何时适合 / 不适合</span></div>
+      <div class="toc-item"><span class="toc-num">2</span><span>安装、配置与界面认识：界面布局、权限模式、模型选择、工作空间</span></div>
+      <div class="toc-item"><span class="toc-num">3</span><span>核心功能详解：Skill、专家中心、记忆系统、自动化、连接器、助理、多工作区</span></div>
+      <div class="toc-item"><span class="toc-num">4</span><span>标准工作流：从需求到交付的 7 步链路 + 任务模板库</span></div>
+      <div class="toc-item"><span class="toc-num">5</span><span>实战案例库：办公自动化、数据分析、内容创作、代码审查、竞品监控</span></div>
+      <div class="toc-item"><span class="toc-num">A</span><span>附录：Skill 开发、MCP 配置、模型对照、指令速查、避坑指南、版本记录</span></div>
+    </div>
+  </div>
+
+  <!-- 本书特点 -->
+  <div class="section">
+    <div class="section-title">本书特点</div>
+    <div class="info-row">
+      <div class="info-tag"><strong>5</strong> 个实战案例</div>
+      <div class="info-tag"><strong>7</strong> 步工作流</div>
+      <div class="info-tag"><strong>59</strong> 页精炼内容</div>
+      <div class="info-tag">非官方 · 开源</div>
+    </div>
+    <div class="pitfall-note">
+      <strong>🤖 五大核心能力全覆盖</strong><br/>
+      本书围绕 WorkBuddy 的 Skill（技能）、专家中心、记忆系统、自动化（Automation）、连接器（Connector / MCP）五大核心能力展开，从界面认识到实战案例，帮你把 AI Agent 真正用起来、跑起来。
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div class="footer-author">编著 · 武小森</div>
+    <div>非官方开源指南 · 不代表 WorkBuddy 官方文档或产品承诺</div>
+    <div style="margin-top: 8px;">
+      <a href="https://github.com/diyiwuyan/workbuddy-orange-book">GitHub</a> · 
+      持续更新中 · 欢迎 Star ⭐
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
