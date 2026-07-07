@@ -5,6 +5,8 @@
 
 一份系统性的 WorkBuddy（腾讯全场景 AI Agent 桌面工作台）使用指南，参考 Codex 橙皮书的写作风格，覆盖从安装配置到自动化实战的全链路内容。
 
+🌐 **在线阅读（GitHub Pages）**：https://diyiwuyan.github.io/workbuddy-orange-book/
+
 ## 内容结构
 
 | 篇章 | 内容 |
@@ -39,7 +41,8 @@
 
 1. 直接阅读 `WorkBuddy橙皮书.pdf`
 2. 或在浏览器打开 `WorkBuddy橙皮书.html`，按 ⌘+P 打印为 PDF
-3. 如需自行重新生成：
+3. 或访问在线落地页 https://diyiwuyan.github.io/workbuddy-orange-book/ 一键在线阅读 / 下载
+4. 如需自行重新生成：
    ```bash
    python3 md2html.py WorkBuddy橙皮书.md WorkBuddy橙皮书.html
    node generate-pdf.js
