@@ -1,141 +1,113 @@
-# WORKBUDDY · ORANGE BOOK
-## NON-OFFICIAL GUIDE / 非官方指南
-
----
-
-<span style="font-size: 48px; font-weight: bold;">WorkBuddy</span>
-
-### 全场景 AI Agent 桌面工作台使用手册
-
----
-
-## 橙皮书
-### 从安装到自动化全链路系统指南
-**非官方开源指南 · 持续更新版**
-
-**编 著 / BY 武小森**
-
----
-
-| 01 | 02 | 03 | 04 | 05 |
-|---|---|---|---|---|
-| 认识 WorkBuddy | 安装与配置 | 核心功能 | 标准工作流 | 实战案例库 |
-
-适合零基础上手、想把 WorkBuddy 接入真实工作流，以及希望系统化掌握 AI Agent 桌面工作台的创作者、运营者和开发者。
-
-**v0.2.0 · 2026 · 07**
-
----
+<div class="titlepage">
+  <div class="tp-kicker">非官方开源指南 · 持续更新版</div>
+  <h1 class="tp-title">WorkBuddy <span class="wb-accent">入门手册</span></h1>
+  <div class="tp-sub">全场景 AI Agent 桌面工作台 · 从安装到自动化全链路系统指南</div>
+  <div class="tp-rule"></div>
+  <p class="tp-intro">适合零基础上手、想把 WorkBuddy 接入真实工作流，以及希望系统化掌握 AI Agent 桌面工作台的创作者、运营者和开发者。</p>
+  <div class="tp-meta">
+    <div><span class="tp-meta-k">编著</span><span class="tp-meta-v">武小森</span></div>
+    <div><span class="tp-meta-k">版本</span><span class="tp-meta-v">v1.0 · 2026</span></div>
+    <div><span class="tp-meta-k">性质</span><span class="tp-meta-v">非官方指南</span></div>
+  </div>
+</div>
 
 <div class="contact-page">
 
-<h2>联系方式</h2>
+<div class="cp-head">联系方式</div>
 
-<p>本橙皮书由 <strong>武小森</strong> 编写。如需交流 AI 使用心得、获取更新通知或加入读者社群，可通过以下方式联系：</p>
+<p class="cp-intro">本<span class="wb-em">橙皮书</span>由 <strong>武小森</strong> 编写。如需交流 AI 使用心得、获取更新通知或加入读者社群，可通过以下方式联系：</p>
 
-<h3>知识星球</h3>
+<div class="cp-grid">
+  <div class="cp-card cp-feature">
+    <img src="contact-xingqiu-large.jpg" alt="知识星球二维码" class="cp-qr-lg" />
+    <div class="cp-feature-body">
+      <div class="cp-card-title">知识星球</div>
+      <div class="cp-card-desc">陆续更新各种 AI 使用图文和视频教程、AI 动向、使用技巧，并答疑解惑。</div>
+      <span class="cp-note">限 100 人，满员后不再接受新成员</span>
+    </div>
+  </div>
+  <div class="cp-card">
+    <div class="cp-card-title">公众号</div>
+    <img src="contact-official.jpg" alt="公众号" class="cp-qr" />
+    <div class="cp-card-desc">获取最新 AI 工具指南和实战案例</div>
+  </div>
+  <div class="cp-card">
+    <div class="cp-card-title">视频号</div>
+    <img src="contact-video.jpg" alt="视频号" class="cp-qr" />
+    <div class="cp-card-desc">观看 AI 工具视频教程</div>
+  </div>
+  <div class="cp-card">
+    <div class="cp-card-title">个人微信</div>
+    <img src="contact-wechat.jpg" alt="个人微信" class="cp-qr" />
+    <div class="cp-card-desc">添加作者微信（备注：橙皮书读者）</div>
+  </div>
+</div>
 
-<p>陆续更新各种 AI 使用图文和视频教程、AI 动向、使用技巧，并答疑解惑。</p>
-
-<img src="contact-xingqiu-large.jpg" alt="知识星球二维码" />
-
-<blockquote>知识星球限 100 人，满员后不再接受新成员。</blockquote>
-
-<h3>其他联系方式</h3>
-
-<table>
-  <tr><th>公众号</th><th>视频号</th><th>个人微信</th></tr>
-  <tr>
-    <td><img src="contact-official.jpg" alt="公众号" /></td>
-    <td><img src="contact-video.jpg" alt="视频号" /></td>
-    <td><img src="contact-wechat.jpg" alt="个人微信" /></td>
-  </tr>
-  <tr>
-    <td>获取最新 AI 工具指南和实战案例</td>
-    <td>观看 AI 工具视频教程</td>
-    <td>直接添加作者微信（备注：橙皮书读者）</td>
-  </tr>
-</table>
-
-<h3>GitHub 仓库</h3>
-
-<p>本橙皮书开源在 GitHub，持续更新中，欢迎 Star ⭐ 关注最新版本：</p>
-
-<p style="text-align:center; margin: 20px 0;">
-  <a href="https://github.com/diyiwuyan/workbuddy-orange-book" style="display:inline-block; padding: 12px 32px; background: #e65100; color: #fff; text-decoration: none; border-radius: 24px; font-weight: 700; font-size: 18px;">github.com/diyiwuyan/workbuddy-orange-book</a>
-</p>
-
-<p style="text-align:center; font-size: 14px; color: #888;">点击上方链接或扫码访问，获取最新 Markdown / HTML / PDF 版本</p>
+<div class="cp-github">
+  <div class="cp-github-text">开源在 GitHub，持续更新，欢迎 Star ⭐</div>
+  <a href="https://github.com/diyiwuyan/workbuddy-orange-book" class="cp-btn">github.com/diyiwuyan/workbuddy-orange-book</a>
+</div>
 
 </div>
 
----
+<div class="toc-wrap">
+  <div class="toc-cap">目 录 · CONTENTS</div>
+  <div class="toc-cap-sub">WorkBuddy 入门手册 · 从安装到自动化全链路系统指南</div>
 
-# WorkBuddy 橙皮书：从安装到自动化全链路系统指南
-## 非官方开源指南 · 持续更新版
-### 写给创作者、开发者和 AI 工具重度用户的全功能使用手册
+  <div class="toc-grid">
+    <div class="toc-card">
+      <div class="toc-num">0</div>
+      <div class="toc-body">
+        <div class="toc-title">使用说明</div>
+        <div class="toc-items">重要声明 · 适合谁 · 阅读路线</div>
+      </div>
+    </div>
+    <div class="toc-card">
+      <div class="toc-num">1</div>
+      <div class="toc-body">
+        <div class="toc-title">先搞懂 WorkBuddy 是什么</div>
+        <div class="toc-items">产品定位 · 核心能力 · 三大模式 · 与同类工具区别</div>
+      </div>
+    </div>
+    <div class="toc-card">
+      <div class="toc-num">2</div>
+      <div class="toc-body">
+        <div class="toc-title">安装、配置与界面</div>
+        <div class="toc-items">安装前准备 · 客户端安装 · 首次启动 · 界面布局 · 权限/模型/工作空间</div>
+      </div>
+    </div>
+    <div class="toc-card">
+      <div class="toc-num">3</div>
+      <div class="toc-body">
+        <div class="toc-title">核心功能详解</div>
+        <div class="toc-items">Skill · 专家中心 · 记忆 · 自动化 · 连接器 · 助理 · 多工作区</div>
+      </div>
+    </div>
+    <div class="toc-card">
+      <div class="toc-num">4</div>
+      <div class="toc-body">
+        <div class="toc-title">标准工作流</div>
+        <div class="toc-items">从需求到交付的完整链路 · 任务模板库</div>
+      </div>
+    </div>
+    <div class="toc-card">
+      <div class="toc-num">5</div>
+      <div class="toc-body">
+        <div class="toc-title">实战案例库</div>
+        <div class="toc-items">办公自动化 · 数据分析 · 内容创作 · 代码审查 · 竞品监控</div>
+      </div>
+    </div>
+    <div class="toc-card toc-appendix">
+      <div class="toc-num">附</div>
+      <div class="toc-body">
+        <div class="toc-title">附录</div>
+        <div class="toc-items">Skill 开发指南 · MCP 配置参考 · 模型选择对照 · 指令速查 · 常见问题与避坑</div>
+      </div>
+    </div>
+  </div>
 
-| 版本 | 最后校验 | 资料性质 |
-|---|---|---|
-| v0.2.0 | 2026-07-04 | 非官方指南，不代表 WorkBuddy 官方文档或产品承诺 |
-
-> 本文以 2026 年 6 月可访问的 WorkBuddy 桌面端、Skill 系统、MCP 连接器、自动化功能、专家中心为参考。WorkBuddy 更新很快，功能入口、配置路径、界面布局都可能变化；涉及具体功能时，请以 WorkBuddy 官方文档和当前版本为准。
-
----
-
-## 目录
-
-**0. 使用说明**
-- 0.1 重要声明
-- 0.2 这份橙皮书适合谁
-- 0.3 阅读路线
-
-**第一篇：先搞懂 WorkBuddy 是什么**
-- WorkBuddy 产品定位
-- 核心能力一览
-- Ask / Plan / Craft 三大模式
-- WorkBuddy 与同类工具的区别
-- 什么时候适合用 WorkBuddy
-- 什么时候不适合
-
-**第二篇：安装、配置与界面认识**
-- 安装前准备
-- 客户端安装（Windows / macOS）
-- 首次启动与登录
-- 界面布局全解析
-- 权限模式配置
-- 模型选择
-- 工作空间设置
-
-**第三篇：核心功能详解**
-- 3.1 Skill 系统（技能）
-- 3.2 专家中心（Expert）
-- 3.3 记忆系统（Memory）
-- 3.4 自动化（Automation）
-- 3.5 连接器（Connector / MCP）
-- 3.6 助理（远程操控）
-- 3.7 项目与多工作区管理
-- 3.8 结果面板与文件管理
-
-**第四篇：标准工作流**
-- 从需求到交付的完整链路
-- WorkBuddy 任务模板库
-
-**第五篇：实战案例库**
-- 实战案例一：每日办公自动化流水线
-- 实战案例二：数据分析与报告生成
-- 实战案例三：内容创作全流程
-- 实战案例四：代码审查自动化
-- 实战案例五：竞品监控与资讯推送
-
-**附录**
-- 附录 A：Skill 开发指南
-- 附录 B：MCP 配置参考
-- 附录 C：模型选择对照表
-- 附录 D：指令速查表
-- 附录 E：常见问题与避坑指南
-
----
+  <p style="text-align:center; font-size: 12.5px; color: #8D6E63; margin-top: 16px;">v1.0 · 2026 · 非官方开源指南，不代表 WorkBuddy 官方文档或产品承诺</p>
+</div>
 
 # 0. 使用说明
 
@@ -165,6 +137,17 @@
 | **办公核心路线** | 运营 / 数据分析 / 行政 | 第一篇 → 第二篇 → 第三篇（Skill / 专家 / 自动化）→ 第四篇 |
 | **开发者路线** | 程序员 / 技术负责人 | 第一篇 → 第二篇 → 第三篇（MCP / 自动化 / Craft 模式）→ 实战案例四 |
 | **自动化专题路线** | 想搭建自动化的所有人 | 第二篇（权限模式）→ 第三篇 3.4 自动化 → 实战案例五 |
+
+<div class="route-block">
+  <div class="rb-title">👉 推荐起点：快速上手路线</div>
+  <div class="route-strip">
+    <span class="route-step">0. 使用说明</span><span class="route-arrow">→</span>
+    <span class="route-step">第一篇 · 认识</span><span class="route-arrow">→</span>
+    <span class="route-step">第二篇 · 安装配置</span><span class="route-arrow">→</span>
+    <span class="route-step">第四篇 · 工作流</span><span class="route-arrow">→</span>
+    <span class="route-step">选读实战案例</span>
+  </div>
+</div>
 
 ---
 
@@ -1865,6 +1848,7 @@ MCP 连接器配置存储在：`~/.workbuddy/mcp.json`
 |---|---|---|
 | v0.1.0 | 2026-07-04 | 初始版本（基于个人使用场景）|
 | v0.2.0 | 2026-07-04 | 全面重写：覆盖界面布局、助理、项目、专家、自动化、技能、Craft、模型选择、连接器、默认权限等核心功能；替换为专业场景案例 |
+| v1.0.0 | 2026-07-10 | 重新定位为《WorkBuddy 入门手册》；重做封面与扉页、联系方式卡片化、目录改为可视化卡片网格、新增阅读路线视觉条；视觉统一升级为橙系精致风 |
 
 ---
 

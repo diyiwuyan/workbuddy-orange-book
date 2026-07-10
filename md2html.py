@@ -158,27 +158,69 @@ def md_to_html(md_path, html_path):
 
     body = ''.join(body_parts)
 
-    # Cover page HTML
+    # Cover page HTML (升级版：入门手册)
     cover = """
-    <div class="cover">
-      <div class="cover-sub">WORKBUDDY · ORANGE BOOK &nbsp;&nbsp;|&nbsp;&nbsp; NON-OFFICIAL GUIDE / 非官方指南</div>
-      <div class="cover-title">WorkBuddy</div>
-      <div class="cover-sub2">写给创作者、开发者与 AI 工具重度用户的使用手册</div>
-      <div class="cover-line"></div>
-      <div class="cover-book">橙皮书</div>
-      <div class="cover-desc">从安装到实战案例的全链路使用指南</div>
-      <div class="cover-desc2">非官方开源指南 · 持续更新版</div>
-      <div class="cover-author">编 著 / BY 武小森</div>
-      <div class="cover-sections">
-        <div class="cover-section"><span class="cs-num">01</span>认识 WorkBuddy</div>
-        <div class="cover-section"><span class="cs-num">02</span>安装与配置</div>
-        <div class="cover-section"><span class="cs-num">03</span>核心功能</div>
-        <div class="cover-section"><span class="cs-num">04</span>标准工作流</div>
-        <div class="cover-section"><span class="cs-num">05</span>实战案例库</div>
+    <div class="wb-cover">
+      <span class="wb-shape wb-shape-1"></span>
+      <span class="wb-shape wb-shape-2"></span>
+      <span class="wb-shape wb-shape-3"></span>
+
+      <div class="wb-series">橙皮书 · ORANGE BOOK</div>
+      <div class="wb-cover-title">WorkBuddy<br><span class="wb-accent">入门手册</span></div>
+      <div class="wb-cover-sub">从安装到自动化 · 全链路系统指南</div>
+
+      <div class="wb-hero">
+        <svg viewBox="0 0 560 200" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="wbG1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#E64A19"/><stop offset="1" stop-color="#FF7043"/>
+            </linearGradient>
+            <linearGradient id="wbG2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFF3E0"/>
+            </linearGradient>
+          </defs>
+          <rect x="56" y="28" width="318" height="152" rx="16" fill="url(#wbG2)" stroke="#FFCCBC" stroke-width="2"/>
+          <rect x="56" y="28" width="318" height="34" rx="16" fill="#FFE0B2"/>
+          <circle cx="80" cy="45" r="5" fill="#FF8A65"/><circle cx="98" cy="45" r="5" fill="#FFB74D"/><circle cx="116" cy="45" r="5" fill="#FFCCBC"/>
+          <rect x="76" y="78" width="58" height="86" rx="10" fill="#FFF3E0"/>
+          <rect x="88" y="92" width="34" height="8" rx="4" fill="#FFB74D"/>
+          <rect x="88" y="108" width="34" height="8" rx="4" fill="#FFCCBC"/>
+          <rect x="88" y="124" width="34" height="8" rx="4" fill="#FFCCBC"/>
+          <rect x="88" y="140" width="34" height="8" rx="4" fill="#FFCCBC"/>
+          <rect x="152" y="82" width="150" height="26" rx="13" fill="#FFE0B2"/>
+          <rect x="172" y="116" width="130" height="22" rx="11" fill="#FFCCBC"/>
+          <g transform="translate(396,38)">
+            <rect width="120" height="66" rx="12" fill="#FFFFFF" stroke="url(#wbG1)" stroke-width="2"/>
+            <circle cx="24" cy="24" r="12" fill="url(#wbG1)"/>
+            <path d="M18 24 l4 4 l8 -9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="44" y="16" width="62" height="7" rx="3.5" fill="#FFB74D"/>
+            <rect x="44" y="30" width="48" height="7" rx="3.5" fill="#FFCCBC"/>
+            <rect x="16" y="48" width="88" height="7" rx="3.5" fill="#FFF3E0"/>
+          </g>
+          <path d="M474 132 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6 z" fill="url(#wbG1)"/>
+          <g transform="translate(392,150)">
+            <rect width="120" height="40" rx="10" fill="#FFFFFF" stroke="#FFCCBC" stroke-width="2"/>
+            <circle cx="20" cy="20" r="10" fill="#FFB74D"/>
+            <rect x="38" y="14" width="60" height="6" rx="3" fill="#FFCCBC"/>
+            <rect x="38" y="26" width="44" height="6" rx="3" fill="#FFF3E0"/>
+          </g>
+        </svg>
       </div>
-      <div class="cover-footer">v0.2.0 &nbsp;·&nbsp; 2026 · 07</div>
+
+      <div class="wb-chapters">
+        <span class="wb-chip">01 认识</span>
+        <span class="wb-chip">02 安装配置</span>
+        <span class="wb-chip">03 核心功能</span>
+        <span class="wb-chip">04 工作流</span>
+        <span class="wb-chip">05 实战案例</span>
+      </div>
+
+      <div class="wb-cover-foot">
+        <span>编著 / 武小森</span><span class="wb-dot">·</span>
+        <span>v1.0 · 2026</span><span class="wb-dot">·</span>
+        <span>非官方开源指南</span>
+      </div>
     </div>
-    <div class="page-break"></div>
     """
 
     full_html = HTML_TEMPLATE.replace('{{BODY}}', cover + '\n' + body)
@@ -234,7 +276,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WorkBuddy 橙皮书</title>
+<title>WorkBuddy 入门手册</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap');
 
@@ -552,6 +594,103 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     margin-top: 8px;
     font-style: italic;
   }
+
+  /* ===== 升级版视觉：入门手册 ===== */
+  .wb-accent { color: #E64A19; }
+
+  /* 封面 */
+  .wb-cover {
+    position: relative;
+    text-align: center;
+    padding: 60px 44px 54px;
+    background:
+      radial-gradient(120% 80% at 85% 0%, #FFCCBC 0%, rgba(255,204,188,0) 60%),
+      radial-gradient(100% 70% at 8% 100%, #FFE0B2 0%, rgba(255,224,178,0) 55%),
+      linear-gradient(160deg, #FFF6EC 0%, #FFE8D6 100%);
+    border: 1px solid #FFD7B0;
+    border-radius: 18px;
+    margin-bottom: 40px;
+    overflow: hidden;
+    page-break-after: always;
+  }
+  .wb-cover .wb-shape { position: absolute; border-radius: 50%; }
+  .wb-shape-1 { width: 190px; height: 190px; top: -64px; right: -46px; background: radial-gradient(circle, #FF8A65 0%, rgba(255,138,101,0) 70%); opacity: .55; }
+  .wb-shape-2 { width: 150px; height: 150px; bottom: -54px; left: -34px; background: radial-gradient(circle, #FFB74D 0%, rgba(255,183,77,0) 70%); opacity: .5; }
+  .wb-shape-3 { width: 96px; height: 96px; top: 44%; left: 7%; background: radial-gradient(circle, #FF7043 0%, rgba(255,112,67,0) 70%); opacity: .3; }
+  .wb-series {
+    position: relative; z-index: 2;
+    display: inline-block; font-size: 13px; letter-spacing: 4px; font-weight: 700;
+    color: #fff; background: linear-gradient(135deg,#E64A19,#FF7043);
+    padding: 7px 20px; border-radius: 999px; margin-bottom: 26px;
+  }
+  .wb-cover-title {
+    position: relative; z-index: 2;
+    font-size: 64px; font-weight: 900; line-height: 1.06; color: #2C2C2C;
+    letter-spacing: -1px; margin-bottom: 14px;
+  }
+  .wb-cover-sub {
+    position: relative; z-index: 2;
+    font-size: 18px; color: #BF360C; font-weight: 700; letter-spacing: 1px; margin-bottom: 28px;
+  }
+  .wb-hero { position: relative; z-index: 2; margin: 0 auto 28px; max-width: 560px; }
+  .wb-hero svg { width: 100%; height: auto; display: block; }
+  .wb-chapters { position: relative; z-index: 2; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 32px; }
+  .wb-chip {
+    font-size: 13px; font-weight: 700; color: #C2410C;
+    background: rgba(255,255,255,.78); border: 1px solid #FFD7B0;
+    padding: 7px 15px; border-radius: 999px;
+  }
+  .wb-cover-foot { position: relative; z-index: 2; font-size: 13px; color: #8D6E63; letter-spacing: 1px; }
+  .wb-cover-foot .wb-dot { margin: 0 10px; color: #FFB74D; }
+
+  /* 扉页 */
+  .titlepage { text-align: center; padding: 26px 10px 12px; page-break-after: always; }
+  .tp-kicker { font-size: 13px; letter-spacing: 3px; color: #E64A19; font-weight: 700; margin-bottom: 18px; }
+  .tp-title { font-size: 42px; font-weight: 900; color: #2C2C2C; letter-spacing: -1px; margin: 0 0 12px; border: none; padding: 0; }
+  .tp-sub { font-size: 16px; color: #5D4037; margin-bottom: 22px; }
+  .tp-rule { width: 64px; height: 4px; background: linear-gradient(90deg,#E64A19,#FF7043); border-radius: 2px; margin: 0 auto 22px; }
+  .tp-intro { max-width: 560px; margin: 0 auto 28px; font-size: 15px; color: #555; line-height: 1.9; }
+  .tp-meta { display: inline-flex; gap: 30px; justify-content: center; }
+  .tp-meta > div { text-align: center; }
+  .tp-meta-k { display: block; font-size: 12px; color: #FF7043; letter-spacing: 2px; margin-bottom: 4px; }
+  .tp-meta-v { display: block; font-size: 16px; font-weight: 700; color: #2C2C2C; }
+
+  /* 联系方式（卡片化重做） */
+  .contact-page { text-align: center; padding: 44px 30px 40px; background: linear-gradient(160deg,#FFF8F0 0%, #FFF1E2 100%); border: 1px solid #FFE0B2; border-radius: 16px; margin: 20px 0 40px; page-break-after: always; }
+  .cp-head { font-size: 26px; font-weight: 900; color: #E64A19; margin-bottom: 12px; border-left: none; padding-left: 0; }
+  .cp-intro { max-width: 620px; margin: 0 auto 24px; font-size: 14px; color: #5D4037; text-align: center; line-height: 1.8; }
+  .wb-em { color: #E64A19; font-weight: 700; }
+  .cp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 760px; margin: 0 auto 26px; }
+  .cp-card { background: #fff; border: 1px solid #FFE0B2; border-radius: 14px; padding: 18px 14px; }
+  .cp-card.cp-feature { grid-column: 1 / -1; display: flex; align-items: center; gap: 22px; text-align: left; padding: 20px 24px; }
+  .cp-card.cp-feature .cp-qr-lg { width: 110px; height: 110px; flex: 0 0 110px; border-radius: 10px; box-shadow: 0 4px 16px rgba(230,81,0,.14); }
+  .cp-card.cp-feature .cp-feature-body { flex: 1; }
+  .cp-card-title { font-size: 16px; font-weight: 800; color: #2C2C2C; margin-bottom: 10px; }
+  .cp-qr { width: 96px; height: 96px; border-radius: 8px; box-shadow: 0 4px 16px rgba(230,81,0,.12); margin-bottom: 8px; }
+  .cp-card-desc { font-size: 12.5px; color: #8D6E63; line-height: 1.6; }
+  .cp-note { display: inline-block; margin-top: 8px; font-size: 11.5px; color: #BF360C; background: #FFF3E0; border: 1px dashed #FFB74D; border-radius: 8px; padding: 4px 10px; }
+  .cp-github { max-width: 680px; margin: 4px auto 0; }
+  .cp-github-text { font-size: 13px; color: #8D6E63; margin-bottom: 10px; }
+  .cp-btn { display: inline-block; padding: 11px 28px; background: linear-gradient(135deg,#E64A19,#FF7043); color: #fff; text-decoration: none; border-radius: 999px; font-weight: 700; font-size: 15px; }
+
+  /* 目录卡片网格 */
+  .toc-wrap { page-break-before: always; }
+  .toc-cap { font-size: 13px; letter-spacing: 3px; color: #E64A19; font-weight: 700; text-align: center; margin-bottom: 6px; }
+  .toc-cap-sub { text-align: center; font-size: 15px; color: #5D4037; margin-bottom: 22px; }
+  .toc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .toc-card { display: flex; gap: 13px; align-items: flex-start; background: linear-gradient(135deg,#FFF8F0,#FFF3E0); border: 1px solid #FFE0B2; border-radius: 12px; padding: 15px 17px; page-break-inside: avoid; }
+  .toc-num { flex: 0 0 40px; height: 40px; border-radius: 10px; background: linear-gradient(135deg,#E64A19,#FF7043); color: #fff; font-weight: 900; font-size: 18px; display: flex; align-items: center; justify-content: center; }
+  .toc-body { flex: 1; }
+  .toc-title { font-size: 16px; font-weight: 800; color: #2C2C2C; margin-bottom: 3px; }
+  .toc-items { font-size: 12.5px; color: #8D6E63; line-height: 1.65; }
+  .toc-card.toc-appendix { grid-column: 1 / -1; background: linear-gradient(135deg,#FFF0E0,#FFE4CC); }
+
+  /* 阅读路线视觉条 */
+  .route-block { background: linear-gradient(135deg,#FFF8F0,#FFF3E0); border: 1px solid #FFE0B2; border-radius: 12px; padding: 16px 18px; margin: 14px 0; page-break-inside: avoid; }
+  .route-block .rb-title { font-size: 14px; font-weight: 800; color: #E64A19; margin-bottom: 10px; }
+  .route-strip { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .route-step { font-size: 12.5px; font-weight: 700; color: #C2410C; background: #fff; border: 1px solid #FFD7B0; padding: 6px 12px; border-radius: 8px; }
+  .route-arrow { color: #FF7043; font-weight: 700; }
 </style>
 </head>
 <body>

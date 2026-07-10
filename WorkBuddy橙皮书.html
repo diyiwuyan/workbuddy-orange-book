@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WorkBuddy 橙皮书</title>
+<title>WorkBuddy 入门手册</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap');
 
@@ -321,104 +321,172 @@
     margin-top: 8px;
     font-style: italic;
   }
+
+  /* ===== 升级版视觉：入门手册 ===== */
+  .wb-accent { color: #E64A19; }
+
+  /* 封面 */
+  .wb-cover {
+    position: relative;
+    text-align: center;
+    padding: 60px 44px 54px;
+    background:
+      radial-gradient(120% 80% at 85% 0%, #FFCCBC 0%, rgba(255,204,188,0) 60%),
+      radial-gradient(100% 70% at 8% 100%, #FFE0B2 0%, rgba(255,224,178,0) 55%),
+      linear-gradient(160deg, #FFF6EC 0%, #FFE8D6 100%);
+    border: 1px solid #FFD7B0;
+    border-radius: 18px;
+    margin-bottom: 40px;
+    overflow: hidden;
+    page-break-after: always;
+  }
+  .wb-cover .wb-shape { position: absolute; border-radius: 50%; }
+  .wb-shape-1 { width: 190px; height: 190px; top: -64px; right: -46px; background: radial-gradient(circle, #FF8A65 0%, rgba(255,138,101,0) 70%); opacity: .55; }
+  .wb-shape-2 { width: 150px; height: 150px; bottom: -54px; left: -34px; background: radial-gradient(circle, #FFB74D 0%, rgba(255,183,77,0) 70%); opacity: .5; }
+  .wb-shape-3 { width: 96px; height: 96px; top: 44%; left: 7%; background: radial-gradient(circle, #FF7043 0%, rgba(255,112,67,0) 70%); opacity: .3; }
+  .wb-series {
+    position: relative; z-index: 2;
+    display: inline-block; font-size: 13px; letter-spacing: 4px; font-weight: 700;
+    color: #fff; background: linear-gradient(135deg,#E64A19,#FF7043);
+    padding: 7px 20px; border-radius: 999px; margin-bottom: 26px;
+  }
+  .wb-cover-title {
+    position: relative; z-index: 2;
+    font-size: 64px; font-weight: 900; line-height: 1.06; color: #2C2C2C;
+    letter-spacing: -1px; margin-bottom: 14px;
+  }
+  .wb-cover-sub {
+    position: relative; z-index: 2;
+    font-size: 18px; color: #BF360C; font-weight: 700; letter-spacing: 1px; margin-bottom: 28px;
+  }
+  .wb-hero { position: relative; z-index: 2; margin: 0 auto 28px; max-width: 560px; }
+  .wb-hero svg { width: 100%; height: auto; display: block; }
+  .wb-chapters { position: relative; z-index: 2; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 32px; }
+  .wb-chip {
+    font-size: 13px; font-weight: 700; color: #C2410C;
+    background: rgba(255,255,255,.78); border: 1px solid #FFD7B0;
+    padding: 7px 15px; border-radius: 999px;
+  }
+  .wb-cover-foot { position: relative; z-index: 2; font-size: 13px; color: #8D6E63; letter-spacing: 1px; }
+  .wb-cover-foot .wb-dot { margin: 0 10px; color: #FFB74D; }
+
+  /* 扉页 */
+  .titlepage { text-align: center; padding: 26px 10px 12px; page-break-after: always; }
+  .tp-kicker { font-size: 13px; letter-spacing: 3px; color: #E64A19; font-weight: 700; margin-bottom: 18px; }
+  .tp-title { font-size: 42px; font-weight: 900; color: #2C2C2C; letter-spacing: -1px; margin: 0 0 12px; border: none; padding: 0; }
+  .tp-sub { font-size: 16px; color: #5D4037; margin-bottom: 22px; }
+  .tp-rule { width: 64px; height: 4px; background: linear-gradient(90deg,#E64A19,#FF7043); border-radius: 2px; margin: 0 auto 22px; }
+  .tp-intro { max-width: 560px; margin: 0 auto 28px; font-size: 15px; color: #555; line-height: 1.9; }
+  .tp-meta { display: inline-flex; gap: 30px; justify-content: center; }
+  .tp-meta > div { text-align: center; }
+  .tp-meta-k { display: block; font-size: 12px; color: #FF7043; letter-spacing: 2px; margin-bottom: 4px; }
+  .tp-meta-v { display: block; font-size: 16px; font-weight: 700; color: #2C2C2C; }
+
+  /* 联系方式（卡片化重做） */
+  .contact-page { text-align: center; padding: 44px 30px 40px; background: linear-gradient(160deg,#FFF8F0 0%, #FFF1E2 100%); border: 1px solid #FFE0B2; border-radius: 16px; margin: 20px 0 40px; page-break-after: always; }
+  .cp-head { font-size: 26px; font-weight: 900; color: #E64A19; margin-bottom: 12px; border-left: none; padding-left: 0; }
+  .cp-intro { max-width: 620px; margin: 0 auto 24px; font-size: 14px; color: #5D4037; text-align: center; line-height: 1.8; }
+  .wb-em { color: #E64A19; font-weight: 700; }
+  .cp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 760px; margin: 0 auto 26px; }
+  .cp-card { background: #fff; border: 1px solid #FFE0B2; border-radius: 14px; padding: 18px 14px; }
+  .cp-card.cp-feature { grid-column: 1 / -1; display: flex; align-items: center; gap: 22px; text-align: left; padding: 20px 24px; }
+  .cp-card.cp-feature .cp-qr-lg { width: 110px; height: 110px; flex: 0 0 110px; border-radius: 10px; box-shadow: 0 4px 16px rgba(230,81,0,.14); }
+  .cp-card.cp-feature .cp-feature-body { flex: 1; }
+  .cp-card-title { font-size: 16px; font-weight: 800; color: #2C2C2C; margin-bottom: 10px; }
+  .cp-qr { width: 96px; height: 96px; border-radius: 8px; box-shadow: 0 4px 16px rgba(230,81,0,.12); margin-bottom: 8px; }
+  .cp-card-desc { font-size: 12.5px; color: #8D6E63; line-height: 1.6; }
+  .cp-note { display: inline-block; margin-top: 8px; font-size: 11.5px; color: #BF360C; background: #FFF3E0; border: 1px dashed #FFB74D; border-radius: 8px; padding: 4px 10px; }
+  .cp-github { max-width: 680px; margin: 4px auto 0; }
+  .cp-github-text { font-size: 13px; color: #8D6E63; margin-bottom: 10px; }
+  .cp-btn { display: inline-block; padding: 11px 28px; background: linear-gradient(135deg,#E64A19,#FF7043); color: #fff; text-decoration: none; border-radius: 999px; font-weight: 700; font-size: 15px; }
+
+  /* 目录卡片网格 */
+  .toc-wrap { page-break-before: always; }
+  .toc-cap { font-size: 13px; letter-spacing: 3px; color: #E64A19; font-weight: 700; text-align: center; margin-bottom: 6px; }
+  .toc-cap-sub { text-align: center; font-size: 15px; color: #5D4037; margin-bottom: 22px; }
+  .toc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .toc-card { display: flex; gap: 13px; align-items: flex-start; background: linear-gradient(135deg,#FFF8F0,#FFF3E0); border: 1px solid #FFE0B2; border-radius: 12px; padding: 15px 17px; page-break-inside: avoid; }
+  .toc-num { flex: 0 0 40px; height: 40px; border-radius: 10px; background: linear-gradient(135deg,#E64A19,#FF7043); color: #fff; font-weight: 900; font-size: 18px; display: flex; align-items: center; justify-content: center; }
+  .toc-body { flex: 1; }
+  .toc-title { font-size: 16px; font-weight: 800; color: #2C2C2C; margin-bottom: 3px; }
+  .toc-items { font-size: 12.5px; color: #8D6E63; line-height: 1.65; }
+  .toc-card.toc-appendix { grid-column: 1 / -1; background: linear-gradient(135deg,#FFF0E0,#FFE4CC); }
+
+  /* 阅读路线视觉条 */
+  .route-block { background: linear-gradient(135deg,#FFF8F0,#FFF3E0); border: 1px solid #FFE0B2; border-radius: 12px; padding: 16px 18px; margin: 14px 0; page-break-inside: avoid; }
+  .route-block .rb-title { font-size: 14px; font-weight: 800; color: #E64A19; margin-bottom: 10px; }
+  .route-strip { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .route-step { font-size: 12.5px; font-weight: 700; color: #C2410C; background: #fff; border: 1px solid #FFD7B0; padding: 6px 12px; border-radius: 8px; }
+  .route-arrow { color: #FF7043; font-weight: 700; }
 </style>
 </head>
 <body>
 
-    <div class="cover">
-      <div class="cover-sub">WORKBUDDY · ORANGE BOOK &nbsp;&nbsp;|&nbsp;&nbsp; NON-OFFICIAL GUIDE / 非官方指南</div>
-      <div class="cover-title">WorkBuddy</div>
-      <div class="cover-sub2">写给创作者、开发者与 AI 工具重度用户的使用手册</div>
-      <div class="cover-line"></div>
-      <div class="cover-book">橙皮书</div>
-      <div class="cover-desc">从安装到实战案例的全链路使用指南</div>
-      <div class="cover-desc2">非官方开源指南 · 持续更新版</div>
-      <div class="cover-author">编 著 / BY 武小森</div>
-      <div class="cover-sections">
-        <div class="cover-section"><span class="cs-num">01</span>认识 WorkBuddy</div>
-        <div class="cover-section"><span class="cs-num">02</span>安装与配置</div>
-        <div class="cover-section"><span class="cs-num">03</span>核心功能</div>
-        <div class="cover-section"><span class="cs-num">04</span>标准工作流</div>
-        <div class="cover-section"><span class="cs-num">05</span>实战案例库</div>
+    <div class="wb-cover">
+      <span class="wb-shape wb-shape-1"></span>
+      <span class="wb-shape wb-shape-2"></span>
+      <span class="wb-shape wb-shape-3"></span>
+
+      <div class="wb-series">橙皮书 · ORANGE BOOK</div>
+      <div class="wb-cover-title">WorkBuddy<br><span class="wb-accent">入门手册</span></div>
+      <div class="wb-cover-sub">从安装到自动化 · 全链路系统指南</div>
+
+      <div class="wb-hero">
+        <svg viewBox="0 0 560 200" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="wbG1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#E64A19"/><stop offset="1" stop-color="#FF7043"/>
+            </linearGradient>
+            <linearGradient id="wbG2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFF3E0"/>
+            </linearGradient>
+          </defs>
+          <rect x="56" y="28" width="318" height="152" rx="16" fill="url(#wbG2)" stroke="#FFCCBC" stroke-width="2"/>
+          <rect x="56" y="28" width="318" height="34" rx="16" fill="#FFE0B2"/>
+          <circle cx="80" cy="45" r="5" fill="#FF8A65"/><circle cx="98" cy="45" r="5" fill="#FFB74D"/><circle cx="116" cy="45" r="5" fill="#FFCCBC"/>
+          <rect x="76" y="78" width="58" height="86" rx="10" fill="#FFF3E0"/>
+          <rect x="88" y="92" width="34" height="8" rx="4" fill="#FFB74D"/>
+          <rect x="88" y="108" width="34" height="8" rx="4" fill="#FFCCBC"/>
+          <rect x="88" y="124" width="34" height="8" rx="4" fill="#FFCCBC"/>
+          <rect x="88" y="140" width="34" height="8" rx="4" fill="#FFCCBC"/>
+          <rect x="152" y="82" width="150" height="26" rx="13" fill="#FFE0B2"/>
+          <rect x="172" y="116" width="130" height="22" rx="11" fill="#FFCCBC"/>
+          <g transform="translate(396,38)">
+            <rect width="120" height="66" rx="12" fill="#FFFFFF" stroke="url(#wbG1)" stroke-width="2"/>
+            <circle cx="24" cy="24" r="12" fill="url(#wbG1)"/>
+            <path d="M18 24 l4 4 l8 -9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="44" y="16" width="62" height="7" rx="3.5" fill="#FFB74D"/>
+            <rect x="44" y="30" width="48" height="7" rx="3.5" fill="#FFCCBC"/>
+            <rect x="16" y="48" width="88" height="7" rx="3.5" fill="#FFF3E0"/>
+          </g>
+          <path d="M474 132 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6 z" fill="url(#wbG1)"/>
+          <g transform="translate(392,150)">
+            <rect width="120" height="40" rx="10" fill="#FFFFFF" stroke="#FFCCBC" stroke-width="2"/>
+            <circle cx="20" cy="20" r="10" fill="#FFB74D"/>
+            <rect x="38" y="14" width="60" height="6" rx="3" fill="#FFCCBC"/>
+            <rect x="38" y="26" width="44" height="6" rx="3" fill="#FFF3E0"/>
+          </g>
+        </svg>
       </div>
-      <div class="cover-footer">v0.2.0 &nbsp;·&nbsp; 2026 · 07</div>
+
+      <div class="wb-chapters">
+        <span class="wb-chip">01 认识</span>
+        <span class="wb-chip">02 安装配置</span>
+        <span class="wb-chip">03 核心功能</span>
+        <span class="wb-chip">04 工作流</span>
+        <span class="wb-chip">05 实战案例</span>
+      </div>
+
+      <div class="wb-cover-foot">
+        <span>编著 / 武小森</span><span class="wb-dot">·</span>
+        <span>v1.0 · 2026</span><span class="wb-dot">·</span>
+        <span>非官方开源指南</span>
+      </div>
     </div>
-    <div class="page-break"></div>
     
-<h1 id="WORKBUDDYORANGEBOOK">WORKBUDDY · ORANGE BOOK</h1>
-<h2 id="NON-OFFICIALGUIDE非官方指南">NON-OFFICIAL GUIDE / 非官方指南</h2>
-<hr>
-<p>&lt;span style=&quot;font-size: 48px; font-weight: bold;&quot;&gt;WorkBuddy&lt;/span&gt;</p>
-<h3 id="全场景AIAgent桌面工作台使用手册">全场景 AI Agent 桌面工作台使用手册</h3>
-<hr>
-<h2 id="橙皮书">橙皮书</h2>
-<h3 id="从安装到自动化全链路系统指南">从安装到自动化全链路系统指南</h3>
-<p><strong>非官方开源指南 · 持续更新版</strong></p>
-<p><strong>编 著 / BY 武小森</strong></p>
-<hr>
-<div class="table-wrap"><table>
-<tr><th>01</th><th>02</th><th>03</th><th>04</th><th>05</th></tr>
-<tr><td>认识 WorkBuddy</td><td>安装与配置</td><td>核心功能</td><td>标准工作流</td><td>实战案例库</td></tr>
-</table></div>
-<p>适合零基础上手、想把 WorkBuddy 接入真实工作流，以及希望系统化掌握 AI Agent 桌面工作台的创作者、运营者和开发者。</p>
-<p><strong>v0.2.0 · 2026 · 07</strong></p>
-<hr>
-<div class="contact-page"><h2>联系方式</h2><p>本橙皮书由 <strong>武小森</strong> 编写。如需交流 AI 使用心得、获取更新通知或加入读者社群，可通过以下方式联系：</p><h3>知识星球</h3><p>陆续更新各种 AI 使用图文和视频教程、AI 动向、使用技巧，并答疑解惑。</p><img src="contact-xingqiu-large.jpg" alt="知识星球二维码" /><blockquote>知识星球限 100 人，满员后不再接受新成员。</blockquote><h3>其他联系方式</h3><table>  <tr><th>公众号</th><th>视频号</th><th>个人微信</th></tr>  <tr>    <td><img src="contact-official.jpg" alt="公众号" /></td>    <td><img src="contact-video.jpg" alt="视频号" /></td>    <td><img src="contact-wechat.jpg" alt="个人微信" /></td>  </tr>  <tr>    <td>获取最新 AI 工具指南和实战案例</td>    <td>观看 AI 工具视频教程</td>    <td>直接添加作者微信（备注：橙皮书读者）</td>  </tr></table><h3>GitHub 仓库</h3><p>本橙皮书开源在 GitHub，持续更新中，欢迎 Star ⭐ 关注最新版本：</p><p style="text-align:center; margin: 20px 0;">  <a href="https://github.com/diyiwuyan/workbuddy-orange-book" style="display:inline-block; padding: 12px 32px; background: #e65100; color: #fff; text-decoration: none; border-radius: 24px; font-weight: 700; font-size: 18px;">github.com/diyiwuyan/workbuddy-orange-book</a></p><p style="text-align:center; font-size: 14px; color: #888;">点击上方链接或扫码访问，获取最新 Markdown / HTML / PDF 版本</p></div>
-<hr>
-<h1 id="WorkBuddy橙皮书从安装到自动化全链路系统指南">WorkBuddy 橙皮书：从安装到自动化全链路系统指南</h1>
-<h2 id="非官方开源指南持续更新版">非官方开源指南 · 持续更新版</h2>
-<h3 id="写给创作者开发者和AI工具重度用户的全功能使用手册">写给创作者、开发者和 AI 工具重度用户的全功能使用手册</h3>
-<div class="table-wrap"><table>
-<tr><th>版本</th><th>最后校验</th><th>资料性质</th></tr>
-<tr><td>v0.2.0</td><td>2026-07-04</td><td>非官方指南，不代表 WorkBuddy 官方文档或产品承诺</td></tr>
-</table></div>
-<blockquote>本文以 2026 年 6 月可访问的 WorkBuddy 桌面端、Skill 系统、MCP 连接器、自动化功能、专家中心为参考。WorkBuddy 更新很快，功能入口、配置路径、界面布局都可能变化；涉及具体功能时，请以 WorkBuddy 官方文档和当前版本为准。</blockquote>
-<hr>
-<h2 id="目录">目录</h2>
-<p><strong>0. 使用说明</strong></p>
-<ul><li>0.1 重要声明</li></ul>
-<ul><li>0.2 这份橙皮书适合谁</li></ul>
-<ul><li>0.3 阅读路线</li></ul>
-<p><strong>第一篇：先搞懂 WorkBuddy 是什么</strong></p>
-<ul><li>WorkBuddy 产品定位</li></ul>
-<ul><li>核心能力一览</li></ul>
-<ul><li>Ask / Plan / Craft 三大模式</li></ul>
-<ul><li>WorkBuddy 与同类工具的区别</li></ul>
-<ul><li>什么时候适合用 WorkBuddy</li></ul>
-<ul><li>什么时候不适合</li></ul>
-<p><strong>第二篇：安装、配置与界面认识</strong></p>
-<ul><li>安装前准备</li></ul>
-<ul><li>客户端安装（Windows / macOS）</li></ul>
-<ul><li>首次启动与登录</li></ul>
-<ul><li>界面布局全解析</li></ul>
-<ul><li>权限模式配置</li></ul>
-<ul><li>模型选择</li></ul>
-<ul><li>工作空间设置</li></ul>
-<p><strong>第三篇：核心功能详解</strong></p>
-<ul><li>3.1 Skill 系统（技能）</li></ul>
-<ul><li>3.2 专家中心（Expert）</li></ul>
-<ul><li>3.3 记忆系统（Memory）</li></ul>
-<ul><li>3.4 自动化（Automation）</li></ul>
-<ul><li>3.5 连接器（Connector / MCP）</li></ul>
-<ul><li>3.6 助理（远程操控）</li></ul>
-<ul><li>3.7 项目与多工作区管理</li></ul>
-<ul><li>3.8 结果面板与文件管理</li></ul>
-<p><strong>第四篇：标准工作流</strong></p>
-<ul><li>从需求到交付的完整链路</li></ul>
-<ul><li>WorkBuddy 任务模板库</li></ul>
-<p><strong>第五篇：实战案例库</strong></p>
-<ul><li>实战案例一：每日办公自动化流水线</li></ul>
-<ul><li>实战案例二：数据分析与报告生成</li></ul>
-<ul><li>实战案例三：内容创作全流程</li></ul>
-<ul><li>实战案例四：代码审查自动化</li></ul>
-<ul><li>实战案例五：竞品监控与资讯推送</li></ul>
-<p><strong>附录</strong></p>
-<ul><li>附录 A：Skill 开发指南</li></ul>
-<ul><li>附录 B：MCP 配置参考</li></ul>
-<ul><li>附录 C：模型选择对照表</li></ul>
-<ul><li>附录 D：指令速查表</li></ul>
-<ul><li>附录 E：常见问题与避坑指南</li></ul>
-<hr>
+<div class="titlepage">  <div class="tp-kicker">非官方开源指南 · 持续更新版</div>  <h1 class="tp-title">WorkBuddy <span class="wb-accent">入门手册</span></h1>  <div class="tp-sub">全场景 AI Agent 桌面工作台 · 从安装到自动化全链路系统指南</div>  <div class="tp-rule"></div>  <p class="tp-intro">适合零基础上手、想把 WorkBuddy 接入真实工作流，以及希望系统化掌握 AI Agent 桌面工作台的创作者、运营者和开发者。</p>  <div class="tp-meta">    <div><span class="tp-meta-k">编著</span><span class="tp-meta-v">武小森</span></div>    <div><span class="tp-meta-k">版本</span><span class="tp-meta-v">v1.0 · 2026</span></div>    <div><span class="tp-meta-k">性质</span><span class="tp-meta-v">非官方指南</span></div>  </div></div>
+<div class="contact-page"><div class="cp-head">联系方式</div><p class="cp-intro">本<span class="wb-em">橙皮书</span>由 <strong>武小森</strong> 编写。如需交流 AI 使用心得、获取更新通知或加入读者社群，可通过以下方式联系：</p><div class="cp-grid">  <div class="cp-card cp-feature">    <img src="contact-xingqiu-large.jpg" alt="知识星球二维码" class="cp-qr-lg" />    <div class="cp-feature-body">      <div class="cp-card-title">知识星球</div>      <div class="cp-card-desc">陆续更新各种 AI 使用图文和视频教程、AI 动向、使用技巧，并答疑解惑。</div>      <span class="cp-note">限 100 人，满员后不再接受新成员</span>    </div>  </div>  <div class="cp-card">    <div class="cp-card-title">公众号</div>    <img src="contact-official.jpg" alt="公众号" class="cp-qr" />    <div class="cp-card-desc">获取最新 AI 工具指南和实战案例</div>  </div>  <div class="cp-card">    <div class="cp-card-title">视频号</div>    <img src="contact-video.jpg" alt="视频号" class="cp-qr" />    <div class="cp-card-desc">观看 AI 工具视频教程</div>  </div>  <div class="cp-card">    <div class="cp-card-title">个人微信</div>    <img src="contact-wechat.jpg" alt="个人微信" class="cp-qr" />    <div class="cp-card-desc">添加作者微信（备注：橙皮书读者）</div>  </div></div><div class="cp-github">  <div class="cp-github-text">开源在 GitHub，持续更新，欢迎 Star ⭐</div>  <a href="https://github.com/diyiwuyan/workbuddy-orange-book" class="cp-btn">github.com/diyiwuyan/workbuddy-orange-book</a></div></div>
+<div class="toc-wrap">  <div class="toc-cap">目 录 · CONTENTS</div>  <div class="toc-cap-sub">WorkBuddy 入门手册 · 从安装到自动化全链路系统指南</div>  <div class="toc-grid">    <div class="toc-card">      <div class="toc-num">0</div>      <div class="toc-body">        <div class="toc-title">使用说明</div>        <div class="toc-items">重要声明 · 适合谁 · 阅读路线</div>      </div>    </div>    <div class="toc-card">      <div class="toc-num">1</div>      <div class="toc-body">        <div class="toc-title">先搞懂 WorkBuddy 是什么</div>        <div class="toc-items">产品定位 · 核心能力 · 三大模式 · 与同类工具区别</div>      </div>    </div>    <div class="toc-card">      <div class="toc-num">2</div>      <div class="toc-body">        <div class="toc-title">安装、配置与界面</div>        <div class="toc-items">安装前准备 · 客户端安装 · 首次启动 · 界面布局 · 权限/模型/工作空间</div>      </div>    </div>    <div class="toc-card">      <div class="toc-num">3</div>      <div class="toc-body">        <div class="toc-title">核心功能详解</div>        <div class="toc-items">Skill · 专家中心 · 记忆 · 自动化 · 连接器 · 助理 · 多工作区</div>      </div>    </div>    <div class="toc-card">      <div class="toc-num">4</div>      <div class="toc-body">        <div class="toc-title">标准工作流</div>        <div class="toc-items">从需求到交付的完整链路 · 任务模板库</div>      </div>    </div>    <div class="toc-card">      <div class="toc-num">5</div>      <div class="toc-body">        <div class="toc-title">实战案例库</div>        <div class="toc-items">办公自动化 · 数据分析 · 内容创作 · 代码审查 · 竞品监控</div>      </div>    </div>    <div class="toc-card toc-appendix">      <div class="toc-num">附</div>      <div class="toc-body">        <div class="toc-title">附录</div>        <div class="toc-items">Skill 开发指南 · MCP 配置参考 · 模型选择对照 · 指令速查 · 常见问题与避坑</div>      </div>    </div>  </div>  <p style="text-align:center; font-size: 12.5px; color: #8D6E63; margin-top: 16px;">v1.0 · 2026 · 非官方开源指南，不代表 WorkBuddy 官方文档或产品承诺</p></div>
 <h1 id="0使用说明">0. 使用说明</h1>
 <h2 id="01重要声明">0.1 重要声明</h2>
 <ul><li>本资料为<strong>非官方指南</strong>，不代表 WorkBuddy 官方文档。</li></ul>
@@ -443,6 +511,7 @@
 <tr><td><strong>开发者路线</strong></td><td>程序员 / 技术负责人</td><td>第一篇 → 第二篇 → 第三篇（MCP / 自动化 / Craft 模式）→ 实战案例四</td></tr>
 <tr><td><strong>自动化专题路线</strong></td><td>想搭建自动化的所有人</td><td>第二篇（权限模式）→ 第三篇 3.4 自动化 → 实战案例五</td></tr>
 </table></div>
+<div class="route-block">  <div class="rb-title">👉 推荐起点：快速上手路线</div>  <div class="route-strip">    <span class="route-step">0. 使用说明</span><span class="route-arrow">→</span>    <span class="route-step">第一篇 · 认识</span><span class="route-arrow">→</span>    <span class="route-step">第二篇 · 安装配置</span><span class="route-arrow">→</span>    <span class="route-step">第四篇 · 工作流</span><span class="route-arrow">→</span>    <span class="route-step">选读实战案例</span>  </div></div>
 <hr>
 <h1 id="第一篇先搞懂WorkBuddy是什么">第一篇：先搞懂 WorkBuddy 是什么</h1>
 <h2 id="WorkBuddy产品定位">WorkBuddy 产品定位</h2>
@@ -1507,6 +1576,7 @@ trigger: 触发词1, 触发词2
 <tr><th>版本</th><th>日期</th><th>说明</th></tr>
 <tr><td>v0.1.0</td><td>2026-07-04</td><td>初始版本（基于个人使用场景）</td></tr>
 <tr><td>v0.2.0</td><td>2026-07-04</td><td>全面重写：覆盖界面布局、助理、项目、专家、自动化、技能、Craft、模型选择、连接器、默认权限等核心功能；替换为专业场景案例</td></tr>
+<tr><td>v1.0.0</td><td>2026-07-10</td><td>重新定位为《WorkBuddy 入门手册》；重做封面与扉页、联系方式卡片化、目录改为可视化卡片网格、新增阅读路线视觉条；视觉统一升级为橙系精致风</td></tr>
 </table></div>
 <hr>
 <p><em>本橙皮书为非官方指南，持续更新中。</em> <em>如有问题或建议，欢迎通过联系方式页面反馈。</em></p>
